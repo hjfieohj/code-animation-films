@@ -1,0 +1,16 @@
+{
+  "project": "tasting-life",
+  "archive": "https://github.com/hjfieohj/code-animation-films/releases/download/collection-2026-10-26/tasting-life--editable-project.zip",
+  "files": [
+    {
+      "path": "source-v1/assets/song.wav",
+      "bytes": 6833934,
+      "sha256": "ba97d02710535f269dbc98ddfe417dc69200e1de652983d116a6b771128259df"
+    },
+    {
+      "path": "source-v2/assets/song.wav",
+      "bytes": 6833934,
+      "sha256": "ba97d02710535f269dbc98ddfe417dc69200e1de652983d116a6b771128259df"
+    }
+  ]
+}

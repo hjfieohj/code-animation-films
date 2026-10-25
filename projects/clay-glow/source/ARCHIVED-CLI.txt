@@ -1,0 +1,12 @@
+Original package pins were retained in the original local project. This public rendering copy uses HyperFrames 0.8.199 after validation.
+{
+  "name": "03-clay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.193 preview",
+    "check": "npx --yes hyperframes@0.8.193 check",
+    "render": "npx --yes hyperframes@0.8.193 render",
+    "publish": "npx --yes hyperframes@0.8.193 publish"
+  }
+}

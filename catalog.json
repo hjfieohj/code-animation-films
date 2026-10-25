@@ -1,0 +1,1719 @@
+[
+  {
+    "slug": "unsent",
+    "title": "未发送",
+    "sources": [
+      "github-publication/restored/unsent-v1/unsent",
+      "github-publication/restored/unsent-v2/unsent",
+      "unsent"
+    ],
+    "videos": [
+      "未发送.mp4",
+      "未发送-人声演唱版.mp4",
+      "未发送-歌词同步版.mp4"
+    ],
+    "story": "凌晨的邮箱、未寄出的信与情绪留白。三个交付版本记录从器乐初稿到真人演唱，再到字幕同步的修订。",
+    "method": "HyperFrames + HTML/SVG，六个独立场景，GSAP 暂停时间线；英文人声使用 Josh Woodward《Swansong》，剪辑、调速、淡化并逐句定位中英字幕。器乐初版、人声过渡版和歌词同步版的三套工程分别归档。",
+    "rights": "credited",
+    "cover": "未发送-封面.png",
+    "number": 1,
+    "source_dirs": [
+      "source-v1",
+      "source-v2",
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "未发送.mp4",
+        "seconds": 48.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 5360191
+      },
+      {
+        "original_name": "未发送-人声演唱版.mp4",
+        "seconds": 48.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 5348984
+      },
+      {
+        "original_name": "未发送-歌词同步版.mp4",
+        "seconds": 48.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 4741072
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "unsent--v1.mp4",
+        "label": "未发送.mp4",
+        "meta": {
+          "seconds": 48.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 5360191
+        },
+        "sha256": "05697978cd556bf10850817c648cbe39f5709d8e01b686456fc0035a4a9e5508"
+      },
+      {
+        "asset": "unsent--v2.mp4",
+        "label": "未发送-人声演唱版.mp4",
+        "meta": {
+          "seconds": 48.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 5348984
+        },
+        "sha256": "d281174e1f711b411bee628b5cac3e3128eaf1f2bd48ba3b7f52c73589e101e0"
+      },
+      {
+        "asset": "unsent--v3.mp4",
+        "label": "未发送-歌词同步版.mp4",
+        "meta": {
+          "seconds": 48.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 4741072
+        },
+        "sha256": "32f2fa3ac4b28dc62c37d056a2bfb7707c82c5d650290d551c2cb6febbc20df3"
+      }
+    ],
+    "package_asset": "unsent--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source/assets/swansong-edit.wav",
+        "bytes": 9214482,
+        "sha256": "e2c2dcca21913ac1e15bf27d55dc77061e8f1555991414931bb997c04bff06ae"
+      },
+      {
+        "path": "source/assets/unsent.wav",
+        "bytes": 8467244,
+        "sha256": "03990c3ba8e4ce5d4129782b748fadc987d6f0524d9cd099813db5b857f143e3"
+      },
+      {
+        "path": "source-v1/assets/unsent.wav",
+        "bytes": 8467244,
+        "sha256": "03990c3ba8e4ce5d4129782b748fadc987d6f0524d9cd099813db5b857f143e3"
+      },
+      {
+        "path": "source-v2/assets/swansong-edit.wav",
+        "bytes": 9214482,
+        "sha256": "e2c2dcca21913ac1e15bf27d55dc77061e8f1555991414931bb997c04bff06ae"
+      },
+      {
+        "path": "source-v2/assets/unsent.wav",
+        "bytes": 8467244,
+        "sha256": "03990c3ba8e4ce5d4129782b748fadc987d6f0524d9cd099813db5b857f143e3"
+      }
+    ],
+    "package_sha256": "8ae73867b125bfc60ebbe93e1f524e320a0264e964d968797c9e9ba62a32f643"
+  },
+  {
+    "slug": "today-no-rush",
+    "title": "今天不赶路",
+    "sources": [
+      "emotion-series/joy",
+      "emotion-series-v2/joy"
+    ],
+    "videos": [
+      "今天不赶路.mp4",
+      "今天不赶路-叙事重制版.mp4"
+    ],
+    "story": "轻快的日常出走，把赶路的惯性变成可以停下来欣赏的小事。叙事版扩展为八个镜头。",
+    "method": "SVG 场景与角色、纯时间动作函数、分层视差和统一字幕时钟；Josh Woodward《Good to Go》真人录音剪辑。两代工程分别归档。",
+    "rights": "credited",
+    "cover": "今天不赶路-重制版分镜.jpg",
+    "number": 2,
+    "source_dirs": [
+      "source-v1",
+      "source-v2"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "今天不赶路.mp4",
+        "seconds": 44.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 5121971
+      },
+      {
+        "original_name": "今天不赶路-叙事重制版.mp4",
+        "seconds": 44.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 8931540
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "today-no-rush--v1.mp4",
+        "label": "今天不赶路.mp4",
+        "meta": {
+          "seconds": 44.5,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 5121971
+        },
+        "sha256": "5a604b49780193dcbd38a2245a2f1689fcb7077a3a03bc0852cc1fa0af308f0d"
+      },
+      {
+        "asset": "today-no-rush--v2.mp4",
+        "label": "今天不赶路-叙事重制版.mp4",
+        "meta": {
+          "seconds": 44.5,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 8931540
+        },
+        "sha256": "82320ba786fa9f85e268c4a8b427e2cfdbbcabe535af93742784d6cd74aceb0e"
+      }
+    ],
+    "package_asset": "today-no-rush--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source-v1/assets/song.wav",
+        "bytes": 8541194,
+        "sha256": "3a26d8566273eb37549193dd24c0750a915616e1f8264e6e73b8dd95e1500396"
+      },
+      {
+        "path": "source-v2/assets/song.wav",
+        "bytes": 8541194,
+        "sha256": "3a26d8566273eb37549193dd24c0750a915616e1f8264e6e73b8dd95e1500396"
+      }
+    ],
+    "package_sha256": "fd919e57022c184d53e38edd9ea1cedf66e8ce9946048a8a74dd34e96d5de05e"
+  },
+  {
+    "slug": "empty-seat",
+    "title": "空出来的座位",
+    "sources": [
+      "emotion-series/sad",
+      "emotion-series-v2/sad"
+    ],
+    "videos": [
+      "空出来的座位.mp4",
+      "空出来的座位-叙事重制版.mp4"
+    ],
+    "story": "从缺席的座位讲述离别，使用留白、空镜和缓慢的环境运动承接失落。",
+    "method": "HyperFrames/SVG，场景时间线与人声同源；Josh Woodward《I’m Letting Go》，英文唱词与中文释义同步。",
+    "rights": "credited",
+    "cover": "空出来的座位-重制版分镜.jpg",
+    "number": 3,
+    "source_dirs": [
+      "source-v1",
+      "source-v2"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "空出来的座位.mp4",
+        "seconds": 30.916667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 2635625
+      },
+      {
+        "original_name": "空出来的座位-叙事重制版.mp4",
+        "seconds": 30.916667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 4037392
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "empty-seat--v1.mp4",
+        "label": "空出来的座位.mp4",
+        "meta": {
+          "seconds": 30.916667,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 2635625
+        },
+        "sha256": "47b497e9cfdf479146f378f4496134a9d723499626bac947372f66cd666385c9"
+      },
+      {
+        "asset": "empty-seat--v2.mp4",
+        "label": "空出来的座位-叙事重制版.mp4",
+        "meta": {
+          "seconds": 30.916667,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 4037392
+        },
+        "sha256": "70bb69cecbc130629615575bfb991b6b7340b87d0a38130d321cfde1876bbb4f"
+      }
+    ],
+    "package_asset": "empty-seat--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source-v1/assets/song.wav",
+        "bytes": 5932878,
+        "sha256": "875a042fa17bac08e135e9cbc25b16429ff8c579575c8c4407f9925f7f717eae"
+      },
+      {
+        "path": "source-v2/assets/song.wav",
+        "bytes": 5932878,
+        "sha256": "875a042fa17bac08e135e9cbc25b16429ff8c579575c8c4407f9925f7f717eae"
+      }
+    ],
+    "package_sha256": "281e32876be6713a46cd75f917ca03925036a1194b2ecbcd009ddf0e8d3e1588"
+  },
+  {
+    "slug": "one-step-forward",
+    "title": "再往前一点",
+    "sources": [
+      "emotion-series/hope",
+      "emotion-series-v2/hope"
+    ],
+    "videos": [
+      "再往前一点.mp4",
+      "再往前一点-叙事重制版.mp4"
+    ],
+    "story": "经历挫折之后继续向前的希望短片，让人物跨越障碍的动作推动场景变化。",
+    "method": "SVG 角色、分段构图、缓动与视差；Josh Woodward《Learn to Fly》真人演唱，保留字幕核对和分镜资料。",
+    "rights": "credited",
+    "cover": "再往前一点-重制版分镜.jpg",
+    "number": 4,
+    "source_dirs": [
+      "source-v1",
+      "source-v2"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "再往前一点.mp4",
+        "seconds": 36.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 3059132
+      },
+      {
+        "original_name": "再往前一点-叙事重制版.mp4",
+        "seconds": 36.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 5104660
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "one-step-forward--v1.mp4",
+        "label": "再往前一点.mp4",
+        "meta": {
+          "seconds": 36.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 3059132
+        },
+        "sha256": "c8bb79a74707acab67220e776f03ca64c482510494375996e8aab661a06701ad"
+      },
+      {
+        "asset": "one-step-forward--v2.mp4",
+        "label": "再往前一点-叙事重制版.mp4",
+        "meta": {
+          "seconds": 36.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 5104660
+        },
+        "sha256": "518dcef943b26319b3df0cc2086757f2ba6170c5966f9794636c5371fabf8555"
+      }
+    ],
+    "package_asset": "one-step-forward--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source-v1/assets/song.wav",
+        "bytes": 6908270,
+        "sha256": "e3a80a718d5ba8e0875722486b8ea4687b451b1b3c30ce2f2389a8ffeb5a1b64"
+      },
+      {
+        "path": "source-v2/assets/song.wav",
+        "bytes": 6908270,
+        "sha256": "e3a80a718d5ba8e0875722486b8ea4687b451b1b3c30ce2f2389a8ffeb5a1b64"
+      }
+    ],
+    "package_sha256": "3f44a20a74e7907c0d4c5b2de6476b1d1b28198094c87ad3d23a9cbb2279ef1c"
+  },
+  {
+    "slug": "tasting-life",
+    "title": "人生试吃装",
+    "sources": [
+      "emotion-series/mixed",
+      "emotion-series-v2/mixed"
+    ],
+    "videos": [
+      "人生试吃装.mp4",
+      "人生试吃装-叙事重制版.mp4"
+    ],
+    "story": "把生活的滋味做成一连串小经历，欢乐、意外和遗憾并置。",
+    "method": "HyperFrames/SVG 多场景编排，表情、道具和镜头共用确定性时钟；Josh Woodward《Already There》录音节选。",
+    "rights": "credited",
+    "cover": "人生试吃装-重制版分镜.jpg",
+    "number": 5,
+    "source_dirs": [
+      "source-v1",
+      "source-v2"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "人生试吃装.mp4",
+        "seconds": 35.625,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 2871950
+      },
+      {
+        "original_name": "人生试吃装-叙事重制版.mp4",
+        "seconds": 35.625,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 5041684
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "tasting-life--v1.mp4",
+        "label": "人生试吃装.mp4",
+        "meta": {
+          "seconds": 35.625,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 2871950
+        },
+        "sha256": "e33cbc56cbd70e4fc07e02eded109b7fc9206251b06f9140ad2f3b5019faeb6d"
+      },
+      {
+        "asset": "tasting-life--v2.mp4",
+        "label": "人生试吃装-叙事重制版.mp4",
+        "meta": {
+          "seconds": 35.625,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 5041684
+        },
+        "sha256": "09a66ac7ed82bb2ebe9fddf9824cbcb0e21c61a809513d2b1f83fd51cc944dee"
+      }
+    ],
+    "package_asset": "tasting-life--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source-v1/assets/song.wav",
+        "bytes": 6833934,
+        "sha256": "ba97d02710535f269dbc98ddfe417dc69200e1de652983d116a6b771128259df"
+      },
+      {
+        "path": "source-v2/assets/song.wav",
+        "bytes": 6833934,
+        "sha256": "ba97d02710535f269dbc98ddfe417dc69200e1de652983d116a6b771128259df"
+      }
+    ],
+    "package_sha256": "e6acc67b8c265f6936766d24cffe777e417867c6f5c581d7671e14932c38a3bc"
+  },
+  {
+    "slug": "emotion-anthology",
+    "title": "小星星：情绪四重奏",
+    "sources": [
+      "emotion-series",
+      "emotion-series-v2"
+    ],
+    "videos": [
+      "小星星-情绪四重奏-合集.mp4",
+      "小星星-情绪四重奏-叙事重制合集.mp4"
+    ],
+    "story": "《今天不赶路》《空出来的座位》《再往前一点》《人生试吃装》的两版合集，按四种情绪连续观看。",
+    "method": "这是已有四支短片的顺序拼接，不是另一套独立动画引擎。工程分别见四个分片项目；原版与叙事版合集都保留。",
+    "rights": "credited",
+    "cover": "小星星-情绪四重奏-分镜预览.jpg",
+    "number": 6,
+    "source_dirs": [],
+    "videos_meta": [
+      {
+        "original_name": "小星星-情绪四重奏-合集.mp4",
+        "seconds": 147.093,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 14796580
+      },
+      {
+        "original_name": "小星星-情绪四重奏-叙事重制合集.mp4",
+        "seconds": 147.093,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 24223307
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "emotion-anthology--v1.mp4",
+        "label": "小星星-情绪四重奏-合集.mp4",
+        "meta": {
+          "seconds": 147.093,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 14796580
+        },
+        "sha256": "7502cd8951a8ab153bdecaff4c9efd195c2d69ec83cc278638e2f3385fccc7cc"
+      },
+      {
+        "asset": "emotion-anthology--v2.mp4",
+        "label": "小星星-情绪四重奏-叙事重制合集.mp4",
+        "meta": {
+          "seconds": 147.093,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 24223307
+        },
+        "sha256": "147e4a51bc41329c4c731ab2b2c4d8d2f73a0e9b56544bf96dbfad6dadd7a61e"
+      }
+    ],
+    "package_asset": "emotion-anthology--editable-project.zip",
+    "audio_files": []
+  },
+  {
+    "slug": "codex-life",
+    "title": "人生正在加载 · Codex",
+    "sources": [
+      "codex-life"
+    ],
+    "videos": [
+      "人生正在加载-Codex.mp4"
+    ],
+    "story": "终端小机器人穿过收件箱工厂、晋升阶梯、人生导航与标准幸福，呈现生活里的悲苦、无奈和荒诞。",
+    "method": "60 秒六幕连续 SVG 世界，角色关节、场景穿越、镜头与字幕统一控制。Codex 机器人为本片原创演绎，并非 OpenAI 官方吉祥物；音乐为 Josh Woodward《Already There》。",
+    "rights": "credited",
+    "cover": "人生正在加载-Codex-封面.png",
+    "number": 7,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "人生正在加载-Codex.mp4",
+        "seconds": 60.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 25041282
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "codex-life.mp4",
+        "label": "人生正在加载-Codex.mp4",
+        "meta": {
+          "seconds": 60.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": true,
+          "bytes": 25041282
+        },
+        "sha256": "d78e8a9c13e1efacb0ddb6e0bf5c7e4819a02905ae9bdd81750cb4a196bf0a38"
+      }
+    ],
+    "package_asset": "codex-life--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source/assets/song.wav",
+        "bytes": 11519822,
+        "sha256": "778ec20e84b32d7677545319486d944d358089dec4c1a20d0c8988cb9e5d9213"
+      }
+    ],
+    "package_sha256": "62cbafbc9dffe19e92e10e8d06b0685044e56bf2dc3d2f918dc682e764866f90"
+  },
+  {
+    "slug": "late-letter",
+    "title": "罗密欧与朱丽叶：迟到的信",
+    "sources": [
+      "romeo-juliet",
+      "romeo-juliet-v2"
+    ],
+    "videos": [
+      "罗密欧与朱丽叶-迟到的信.mp4",
+      "罗密欧与朱丽叶-迟到的信-精修重制版.mp4"
+    ],
+    "story": "维罗纳的相遇、家族阻隔和一封没有及时到达的信。莎士比亚公版故事的原创中文改编，角色设为成年人。",
+    "method": "215 秒 SVG 叙事动画，自然人体比例、关节与眼睑、音频能量口型，四角色中文 Edge 合成配音；本地程序合成配乐及拟音。精修版重画人物与环境，增加细节插镜、对白避让和声音事件表。",
+    "rights": "original-tts",
+    "cover": "罗密欧与朱丽叶-精修版-封面.png",
+    "number": 8,
+    "source_dirs": [
+      "source-v1",
+      "source-v2"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "罗密欧与朱丽叶-迟到的信.mp4",
+        "seconds": 215.416667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 86291786
+      },
+      {
+        "original_name": "罗密欧与朱丽叶-迟到的信-精修重制版.mp4",
+        "seconds": 215.416667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 110367480
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "late-letter--v1.mp4",
+        "label": "罗密欧与朱丽叶-迟到的信.mp4",
+        "meta": {
+          "seconds": 215.416667,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 86291786
+        },
+        "sha256": "a29e8e4533a2bec89f01e9fe481112a16e10db6f36c5a14d4f22630edbb026dc"
+      },
+      {
+        "asset": "late-letter--v2.mp4",
+        "label": "罗密欧与朱丽叶-迟到的信-精修重制版.mp4",
+        "meta": {
+          "seconds": 215.416667,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 110367480
+        },
+        "sha256": "f1bb61c9e201d7c1b1a5cd3dc4c2cb80b79ddb4a462c9022867b4b967c512a0c"
+      }
+    ],
+    "package_asset": "late-letter--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source-v1/assets/ambience.wav",
+        "bytes": 41355308,
+        "sha256": "a7fc3d6a617a5009e35fc43545f23598ae060442669d1e73e0a3ef066c9f0758"
+      },
+      {
+        "path": "source-v1/assets/dialogue.wav",
+        "bytes": 41355308,
+        "sha256": "58884f457f88ac8f2addf2d3da68c15fb7f4222e3468f933d83cae4682dd0362"
+      },
+      {
+        "path": "source-v1/assets/mix-reference.wav",
+        "bytes": 41355308,
+        "sha256": "cf02dc4ef28591f4d304b22c9da54342d032bd690439511c4ab0c8bee0b432e4"
+      },
+      {
+        "path": "source-v1/assets/music.wav",
+        "bytes": 41355308,
+        "sha256": "08c478bcce812e5fb7adcb909da87662217b9ff5f2dc43793c7703351f7ef217"
+      },
+      {
+        "path": "source-v1/assets/voices/01.mp3",
+        "bytes": 56592,
+        "sha256": "942613e968cc84f29acc43a40f4db839d36033420a9a127efe1fadb6aebbd9a7"
+      },
+      {
+        "path": "source-v1/assets/voices/02.mp3",
+        "bytes": 47952,
+        "sha256": "ef35f361f404386f5c1269b0377ab27fe356e0ecc9b7771b5c3c636cbd5e96ec"
+      },
+      {
+        "path": "source-v1/assets/voices/03.mp3",
+        "bytes": 15984,
+        "sha256": "8692f54961ef370a1d28768e0443dcda37424704a9d5fe3713ba15bb23bf6c7c"
+      },
+      {
+        "path": "source-v1/assets/voices/04.mp3",
+        "bytes": 14112,
+        "sha256": "817a99e7caa71b05081c7a439251cdab724494aedfad8767b10355e9b8e3decc"
+      },
+      {
+        "path": "source-v1/assets/voices/05.mp3",
+        "bytes": 28512,
+        "sha256": "ac1077d966b4bd816eb23fdc80da24a1ee1ed9c5e88ea60fc6c34428ddb7e1ab"
+      },
+      {
+        "path": "source-v1/assets/voices/06.mp3",
+        "bytes": 41616,
+        "sha256": "5d2bb7357d68aa6b916e425655e16ab20880dbb981ad5b3731a7d912046e73c1"
+      },
+      {
+        "path": "source-v1/assets/voices/07.mp3",
+        "bytes": 37872,
+        "sha256": "6070103ab81bf019079afb1c9a261ec8d759a46f08f05893d7c5508e2b1fe42b"
+      },
+      {
+        "path": "source-v1/assets/voices/08.mp3",
+        "bytes": 27504,
+        "sha256": "87bae692d045d00d0753d717da04d58555ac16ffe395cc1b7670ab550d01b02b"
+      },
+      {
+        "path": "source-v1/assets/voices/09.mp3",
+        "bytes": 40032,
+        "sha256": "f756f183bd110455c213c1d4ba30b5fb4a8a13727ef58ccc69e1ceeb47fa3918"
+      },
+      {
+        "path": "source-v1/assets/voices/10.mp3",
+        "bytes": 36576,
+        "sha256": "1cbfa4181ab2708bc6ab0103e3b695e18711a3d5937a601ed8d2ce59253439a2"
+      },
+      {
+        "path": "source-v1/assets/voices/11.mp3",
+        "bytes": 41616,
+        "sha256": "2b138e9448bba4c061229411d0aae76411291a59b6f2448e0c63cd79922bd651"
+      },
+      {
+        "path": "source-v1/assets/voices/12.mp3",
+        "bytes": 36144,
+        "sha256": "5e3eefbfb34fa132b1787b1ce4ce5de06a9c2ca74aa70b53fcfc06c9aa10fc24"
+      },
+      {
+        "path": "source-v1/assets/voices/13.mp3",
+        "bytes": 53280,
+        "sha256": "f65098ae559a9b6f3256b699722c6c8b19f27cdb414b1601ca77d1cef195ef66"
+      },
+      {
+        "path": "source-v1/assets/voices/14.mp3",
+        "bytes": 34272,
+        "sha256": "56c73009cd6214cf7ece7b72503ccb5775e35a5ef67cdbfa8296271dc80f9bbb"
+      },
+      {
+        "path": "source-v1/assets/voices/15.mp3",
+        "bytes": 46944,
+        "sha256": "565449405e7b91814638bf78ed0ada6f051d215597e037fef9cfd30c405a8346"
+      },
+      {
+        "path": "source-v1/assets/voices/16.mp3",
+        "bytes": 42624,
+        "sha256": "4d60f140b17e3c184eec3bc480663358a357cff5ca85084c36d1cc5bd981e6c6"
+      },
+      {
+        "path": "source-v1/assets/voices/17.mp3",
+        "bytes": 43776,
+        "sha256": "a83d944f14d872a31303cc83bb86e7179bbb4bd70514d2f6555e5fccd04aab5d"
+      },
+      {
+        "path": "source-v1/assets/voices/18.mp3",
+        "bytes": 30816,
+        "sha256": "725e928eb64541b55a5641ed33e51939b523e1c30f9c6abd206e02f26e36d097"
+      },
+      {
+        "path": "source-v1/assets/voices/19.mp3",
+        "bytes": 46080,
+        "sha256": "81b7f8a0bc9b7448b572644c9f7ef365f31717ed3aded58ad6f9031fbd4b5200"
+      },
+      {
+        "path": "source-v1/assets/voices/20.mp3",
+        "bytes": 28800,
+        "sha256": "57802586ef310ae1bbd5838e83aa6a54c73f57e30bcfba87e5ddf758491ef3ae"
+      },
+      {
+        "path": "source-v1/assets/voices/21.mp3",
+        "bytes": 51696,
+        "sha256": "48111c2eff6f6a12c46e1a16f3a87c32a5a59dd3cb4a53dfc95c9eed2fb29179"
+      },
+      {
+        "path": "source-v1/assets/voices/22.mp3",
+        "bytes": 41760,
+        "sha256": "778cf88764a9d5359d65d7f86cb93a66fd05dbf670d88ceea2647bd07b9a16db"
+      },
+      {
+        "path": "source-v1/assets/voices/23.mp3",
+        "bytes": 24192,
+        "sha256": "a7d129dd7efa1c2eb3d7df19d0842342f18cfd5c40c45986ed7a2af9eb906752"
+      },
+      {
+        "path": "source-v1/assets/voices/24.mp3",
+        "bytes": 19296,
+        "sha256": "e5ce3011d2034f432b13161d46b0bdf5f0b751edf77d4d8935899832e77e0afb"
+      },
+      {
+        "path": "source-v1/assets/voices/25.mp3",
+        "bytes": 28080,
+        "sha256": "598c5c6336f259934a0b7ee720bfa6f7d6bdec0a39b6fbd410e88264e78aa945"
+      },
+      {
+        "path": "source-v1/assets/voices/26.mp3",
+        "bytes": 52992,
+        "sha256": "72c17bb1dca37cdbcd3aec4078d4f7c81a625db14777373e639ec4179c545629"
+      },
+      {
+        "path": "source-v1/assets/voices/27.mp3",
+        "bytes": 8640,
+        "sha256": "438acca98be6b3e8989f6d9327d287566f2706b250d2d718450b3334801a9442"
+      },
+      {
+        "path": "source-v1/assets/voices/28.mp3",
+        "bytes": 47376,
+        "sha256": "fae791051d2c48dbcb62301dc146e30e1404875debc837d9382a5289fb4569a4"
+      },
+      {
+        "path": "source-v1/assets/voices/29.mp3",
+        "bytes": 34416,
+        "sha256": "fe18febced6bfa062c7c860adff2234ed453dddea3aa779d1a5914f4c9a896c7"
+      },
+      {
+        "path": "source-v2/assets/ambience.wav",
+        "bytes": 41355308,
+        "sha256": "38f987e4fbaee1f7f665cc4fd5b29073eb0912e3eef586ea0e6a01820c519805"
+      },
+      {
+        "path": "source-v2/assets/dialogue.wav",
+        "bytes": 41355308,
+        "sha256": "58884f457f88ac8f2addf2d3da68c15fb7f4222e3468f933d83cae4682dd0362"
+      },
+      {
+        "path": "source-v2/assets/mix-reference.wav",
+        "bytes": 41355308,
+        "sha256": "7b225610ce5ce1faa70edde3bcec8be73fe52c9f6f7dc5a8567bf45714161131"
+      },
+      {
+        "path": "source-v2/assets/music.wav",
+        "bytes": 41355308,
+        "sha256": "f6b3aeed9ca4d57c127d32545bafe168bd79535c0d9851e0af867b1bd4e320ae"
+      },
+      {
+        "path": "source-v2/assets/voices/01.mp3",
+        "bytes": 56592,
+        "sha256": "942613e968cc84f29acc43a40f4db839d36033420a9a127efe1fadb6aebbd9a7"
+      },
+      {
+        "path": "source-v2/assets/voices/02.mp3",
+        "bytes": 47952,
+        "sha256": "ef35f361f404386f5c1269b0377ab27fe356e0ecc9b7771b5c3c636cbd5e96ec"
+      },
+      {
+        "path": "source-v2/assets/voices/03.mp3",
+        "bytes": 15984,
+        "sha256": "8692f54961ef370a1d28768e0443dcda37424704a9d5fe3713ba15bb23bf6c7c"
+      },
+      {
+        "path": "source-v2/assets/voices/04.mp3",
+        "bytes": 14112,
+        "sha256": "817a99e7caa71b05081c7a439251cdab724494aedfad8767b10355e9b8e3decc"
+      },
+      {
+        "path": "source-v2/assets/voices/05.mp3",
+        "bytes": 28512,
+        "sha256": "ac1077d966b4bd816eb23fdc80da24a1ee1ed9c5e88ea60fc6c34428ddb7e1ab"
+      },
+      {
+        "path": "source-v2/assets/voices/06.mp3",
+        "bytes": 41616,
+        "sha256": "5d2bb7357d68aa6b916e425655e16ab20880dbb981ad5b3731a7d912046e73c1"
+      },
+      {
+        "path": "source-v2/assets/voices/07.mp3",
+        "bytes": 37872,
+        "sha256": "6070103ab81bf019079afb1c9a261ec8d759a46f08f05893d7c5508e2b1fe42b"
+      },
+      {
+        "path": "source-v2/assets/voices/08.mp3",
+        "bytes": 27504,
+        "sha256": "87bae692d045d00d0753d717da04d58555ac16ffe395cc1b7670ab550d01b02b"
+      },
+      {
+        "path": "source-v2/assets/voices/09.mp3",
+        "bytes": 40032,
+        "sha256": "f756f183bd110455c213c1d4ba30b5fb4a8a13727ef58ccc69e1ceeb47fa3918"
+      },
+      {
+        "path": "source-v2/assets/voices/10.mp3",
+        "bytes": 36576,
+        "sha256": "1cbfa4181ab2708bc6ab0103e3b695e18711a3d5937a601ed8d2ce59253439a2"
+      },
+      {
+        "path": "source-v2/assets/voices/11.mp3",
+        "bytes": 41616,
+        "sha256": "2b138e9448bba4c061229411d0aae76411291a59b6f2448e0c63cd79922bd651"
+      },
+      {
+        "path": "source-v2/assets/voices/12.mp3",
+        "bytes": 36144,
+        "sha256": "5e3eefbfb34fa132b1787b1ce4ce5de06a9c2ca74aa70b53fcfc06c9aa10fc24"
+      },
+      {
+        "path": "source-v2/assets/voices/13.mp3",
+        "bytes": 53280,
+        "sha256": "f65098ae559a9b6f3256b699722c6c8b19f27cdb414b1601ca77d1cef195ef66"
+      },
+      {
+        "path": "source-v2/assets/voices/14.mp3",
+        "bytes": 34272,
+        "sha256": "56c73009cd6214cf7ece7b72503ccb5775e35a5ef67cdbfa8296271dc80f9bbb"
+      },
+      {
+        "path": "source-v2/assets/voices/15.mp3",
+        "bytes": 46944,
+        "sha256": "565449405e7b91814638bf78ed0ada6f051d215597e037fef9cfd30c405a8346"
+      },
+      {
+        "path": "source-v2/assets/voices/16.mp3",
+        "bytes": 42624,
+        "sha256": "4d60f140b17e3c184eec3bc480663358a357cff5ca85084c36d1cc5bd981e6c6"
+      },
+      {
+        "path": "source-v2/assets/voices/17.mp3",
+        "bytes": 43776,
+        "sha256": "a83d944f14d872a31303cc83bb86e7179bbb4bd70514d2f6555e5fccd04aab5d"
+      },
+      {
+        "path": "source-v2/assets/voices/18.mp3",
+        "bytes": 30816,
+        "sha256": "725e928eb64541b55a5641ed33e51939b523e1c30f9c6abd206e02f26e36d097"
+      },
+      {
+        "path": "source-v2/assets/voices/19.mp3",
+        "bytes": 46080,
+        "sha256": "81b7f8a0bc9b7448b572644c9f7ef365f31717ed3aded58ad6f9031fbd4b5200"
+      },
+      {
+        "path": "source-v2/assets/voices/20.mp3",
+        "bytes": 28800,
+        "sha256": "57802586ef310ae1bbd5838e83aa6a54c73f57e30bcfba87e5ddf758491ef3ae"
+      },
+      {
+        "path": "source-v2/assets/voices/21.mp3",
+        "bytes": 51696,
+        "sha256": "48111c2eff6f6a12c46e1a16f3a87c32a5a59dd3cb4a53dfc95c9eed2fb29179"
+      },
+      {
+        "path": "source-v2/assets/voices/22.mp3",
+        "bytes": 41760,
+        "sha256": "778cf88764a9d5359d65d7f86cb93a66fd05dbf670d88ceea2647bd07b9a16db"
+      },
+      {
+        "path": "source-v2/assets/voices/23.mp3",
+        "bytes": 24192,
+        "sha256": "a7d129dd7efa1c2eb3d7df19d0842342f18cfd5c40c45986ed7a2af9eb906752"
+      },
+      {
+        "path": "source-v2/assets/voices/24.mp3",
+        "bytes": 19296,
+        "sha256": "e5ce3011d2034f432b13161d46b0bdf5f0b751edf77d4d8935899832e77e0afb"
+      },
+      {
+        "path": "source-v2/assets/voices/25.mp3",
+        "bytes": 28080,
+        "sha256": "598c5c6336f259934a0b7ee720bfa6f7d6bdec0a39b6fbd410e88264e78aa945"
+      },
+      {
+        "path": "source-v2/assets/voices/26.mp3",
+        "bytes": 52992,
+        "sha256": "72c17bb1dca37cdbcd3aec4078d4f7c81a625db14777373e639ec4179c545629"
+      },
+      {
+        "path": "source-v2/assets/voices/27.mp3",
+        "bytes": 8640,
+        "sha256": "438acca98be6b3e8989f6d9327d287566f2706b250d2d718450b3334801a9442"
+      },
+      {
+        "path": "source-v2/assets/voices/28.mp3",
+        "bytes": 47376,
+        "sha256": "fae791051d2c48dbcb62301dc146e30e1404875debc837d9382a5289fb4569a4"
+      },
+      {
+        "path": "source-v2/assets/voices/29.mp3",
+        "bytes": 34416,
+        "sha256": "fe18febced6bfa062c7c860adff2234ed453dddea3aa779d1a5914f4c9a896c7"
+      }
+    ],
+    "package_sha256": "f70932782c50186bee6d58f475bd5211256fec887638a56df9914ea7bd2c5de2"
+  },
+  {
+    "slug": "duck-adventure",
+    "title": "小鸭的三千块奇遇",
+    "sources": [
+      "sunset-little-joy"
+    ],
+    "videos": [
+      "小鸭的三千块奇遇.mp4"
+    ],
+    "story": "小鸭与朋友经历八个荒诞典故：漂钱、周日、靠山、泥偶、偷光、小船、让梨和搬家。欢乐中带一点心酸。",
+    "method": "1080×1920 竖屏 SVG，八段故事、角色表情与动作、原声能量及分句节奏。公开版删除用户参考原声与歌词，只展示原创画面。",
+    "rights": "visual-only",
+    "cover": "小鸭的三千块奇遇-封面.png",
+    "number": 9,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "小鸭的三千块奇遇.mp4",
+        "seconds": 32.458333,
+        "width": 1080,
+        "height": 1920,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 10426424
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "duck-adventure--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 32.458333,
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "audio": false,
+          "bytes": 4823131
+        },
+        "sha256": "0b79cfc025f51933f72dd3e734c5ef4cd0c5f8f7bb64180f92264863a5693f6b"
+      }
+    ],
+    "package_asset": "duck-adventure--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "5f64e946f8bff2f6c9c8646ef9d487db2c5dbc1a6a6327580f819dd22f01a0dd"
+  },
+  {
+    "slug": "anime-study",
+    "title": "Anime.js 官方 SVG 示例研习",
+    "sources": [
+      "svg-study-20261023/demo"
+    ],
+    "videos": [
+      "SVG研习-Animejs官方示例.mp4"
+    ],
+    "story": "学习落下、挤压、回弹、SVG 形变与文字错位显现的短样片。",
+    "method": "Anime.js 官方 V4 Logo Animation 的本地化运行和离线帧采集，约 9.27 秒、720p30、无音轨。图形与原始动作属于 Anime.js 上游示例；这是研习复现，不作为原创影片。",
+    "rights": "upstream-mit",
+    "cover": "SVG研习-Animejs官方示例-关键帧.jpg",
+    "number": 10,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "SVG研习-Animejs官方示例.mp4",
+        "seconds": 9.266667,
+        "width": 1280,
+        "height": 720,
+        "fps": "30/1",
+        "audio": false,
+        "bytes": 288590
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "anime-study.mp4",
+        "label": "SVG研习-Animejs官方示例.mp4",
+        "meta": {
+          "seconds": 9.266667,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 288590
+        },
+        "sha256": "c6ea27869552c9d3d75956d6f5bb10f93d2809981cda9878ccb35a48f631f5a9"
+      }
+    ],
+    "package_asset": "anime-study--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "61378e52e33ce409a40ebc626587c9accde6eb8f95a32dc3e9dc2c940d6c943e"
+  },
+  {
+    "slug": "send-sunshine",
+    "title": "把晴天寄给你",
+    "sources": [
+      "sun-city"
+    ],
+    "videos": [
+      "把晴天寄给你-SVG音乐短片.mp4"
+    ],
+    "story": "女孩把晴天装进明信片，穿过街道、天空、山海与雨幕，送到窗边等候的人手里。",
+    "method": "九镜头 SVG 新绘，GSAP 摄影与角色动作，Anime.js 太阳变纸鸟的形变转场。原制作参考《日不落》的 30 秒公开试听；公开工程及画面版不附该录音。",
+    "rights": "visual-only",
+    "cover": "把晴天寄给你-九镜头预览.jpg",
+    "number": 11,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "把晴天寄给你-SVG音乐短片.mp4",
+        "seconds": 30.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 15294183
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "send-sunshine--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 30.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 14532916
+        },
+        "sha256": "458ec69979f72730257b9f546a10156fe63b611f4efc13d6a89e686ba15e89cd"
+      }
+    ],
+    "package_asset": "send-sunshine--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "ce9656d09431a905c56dfa5ac43a28e10233ba6d3bebcfaeffa1580ead76e53a"
+  },
+  {
+    "slug": "sunshine-post",
+    "title": "日不落：晴天投递局",
+    "sources": [
+      "daylight-quest"
+    ],
+    "videos": [
+      "日不落-晴天投递局.mp4"
+    ],
+    "story": "把守护、想念与投递做成小游戏式旅程，穿过白昼，抵达夜晚的陪伴。",
+    "method": "12 段 SVG 场景，quest.js 绘制角色关节、跑跳、收集与视差；按参考演唱提取切点。公开版本移除歌曲及歌词，保留动画和可编辑节奏数据。",
+    "rights": "visual-only",
+    "cover": "日不落-晴天投递局-镜头预览.jpg",
+    "number": 12,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "日不落-晴天投递局.mp4",
+        "seconds": 45.833333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 27430494
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "sunshine-post--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 45.833333,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 14601005
+        },
+        "sha256": "47ff23a0c94c3e46d0ca6133e9c5b22f8b2be1f46dec624d842a8cac4d99e772"
+      }
+    ],
+    "package_asset": "sunshine-post--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "38b11252836227b6231cbc8a5f1cef8fa8e77933bfd1be021fa6417d0be72308"
+  },
+  {
+    "slug": "memory-save",
+    "title": "把回忆拼好给你：回忆存档",
+    "sources": [
+      "memory-quest"
+    ],
+    "videos": [
+      "把回忆拼好给你-回忆存档.mp4"
+    ],
+    "story": "以合作闯关表现相遇、阴霾、烟花、时差、放下与自我照顾，收集反馈成为叙事动作。",
+    "method": "原创 SVG 画面与角色，确定性角色运动、计分、烟花和场景转接，独立 SVG 关键帧可编辑。公开版删除参考录音及歌词。",
+    "rights": "visual-only",
+    "cover": "把回忆拼好给你-回忆存档-镜头预览.jpg",
+    "number": 13,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "把回忆拼好给你-回忆存档.mp4",
+        "seconds": 56.933333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 33481951
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "memory-save--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 56.933333,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 17263121
+        },
+        "sha256": "16a382b0d0eda2441fe11cb340ce60fd00c354a3b9e6fbcce86c0061c9b32b26"
+      }
+    ],
+    "package_asset": "memory-save--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "133a19c902eddc23fdac98b18d0489665f1681b8b75c3bbe04c0d92ace08c36b"
+  },
+  {
+    "slug": "memory-road",
+    "title": "把回忆拼成路",
+    "sources": [
+      "memory-road"
+    ],
+    "videos": [
+      "把回忆拼成路-故事版.mp4"
+    ],
+    "story": "五幕纸艺道路故事，让人物在共同走过的路上面对分离、回忆和新的前行。",
+    "method": "57 秒 SVG 舞台、五段场景、关节人物与摄影，28 个独立 SVG 关键姿态；研习 paper-collage-reveal 的确定性错位。公开版本无参考录音和歌词。",
+    "rights": "visual-only",
+    "cover": "把回忆拼成路-镜头预览.jpg",
+    "number": 14,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "把回忆拼成路-故事版.mp4",
+        "seconds": 56.933333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 28474352
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "memory-road--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 56.933333,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 14374465
+        },
+        "sha256": "53e23db3ee3a039853aff5caa6e68883f9e7ffbccba71fd7a66ae3a09312785d"
+      }
+    ],
+    "package_asset": "memory-road--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "1f1ba8834ba4de2adb292aad4beb1507e80b09ad698f3e774d10f2c94fb98a77"
+  },
+  {
+    "slug": "lost-stars",
+    "title": "星星失物招领",
+    "sources": [
+      "star-post"
+    ],
+    "videos": [
+      "星星失物招领-纸艺故事.mp4",
+      "星星失物招领-跳动字幕版.mp4"
+    ],
+    "story": "纸艺舞台上的失物招领与星星旅程。两个交付版本记录固定字幕到逐词弹跳字幕的修订。",
+    "method": "Canvas 纸偶剧场、五幕场景、12fps 材料节奏，原版由字幕行演进为逐词/逐字弹性、进度与音乐能量反馈。公开版关闭原歌曲及歌词轨；保留空字幕接口以替换自有内容。",
+    "rights": "visual-only",
+    "cover": null,
+    "number": 15,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "星星失物招领-纸艺故事.mp4",
+        "seconds": 28.2,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 29735636
+      },
+      {
+        "original_name": "星星失物招领-跳动字幕版.mp4",
+        "seconds": 28.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 32468862
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "lost-stars--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 28.5,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 12107887
+        },
+        "sha256": "a3d334a1e453a8156fdabd67cccc6faed70353be03ca66a557c58ec4e5804c80"
+      }
+    ],
+    "package_asset": "lost-stars--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "5d8ba902378908823b9108d7047bfc5294c2ecad8aa911818dc99540378f7865"
+  },
+  {
+    "slug": "collage-spring",
+    "title": "把旧日子剪成春天",
+    "sources": [
+      "style-trio/01-collage"
+    ],
+    "videos": [
+      "三种风格-01-collage-把旧日子剪成春天.mp4"
+    ],
+    "story": "把旧物、纸片和记忆剪成一段明亮的春天，突出纸张层级与手作质感。",
+    "method": "改编肖雄 XIAOXIONG 的 sy-styles-20 拼贴风格，Canvas/HTML 场景与 HyperFrames 时间桥接；材料纹理、错位运动、镜头和标题重新编排。公开版去除商业歌曲和歌词。",
+    "rights": "visual-only",
+    "cover": null,
+    "number": 16,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "三种风格-01-collage-把旧日子剪成春天.mp4",
+        "seconds": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 104304922
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "collage-spring--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 17.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 48723496
+        },
+        "sha256": "b6d706c55e78d098318d8f2a08041ceced7a74afc8756468a611aae2188bf94d"
+      }
+    ],
+    "package_asset": "collage-spring--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "7b70c729a501b6673720f4659cf4d9bdcfc2fa9303fba7f1a3c73ca5b61910ee"
+  },
+  {
+    "slug": "pixel-lantern",
+    "title": "提灯穿过长夜",
+    "sources": [
+      "style-trio/02-pixel"
+    ],
+    "videos": [
+      "三种风格-02-pixel-提灯穿过长夜.mp4"
+    ],
+    "story": "像素角色带着灯穿过夜色，以有限分辨率、光点和层层远景表现前进。",
+    "method": "基于 sy-styles-20 的像素风格研究，Canvas 像素绘制、低分辨率放大与确定性视差；公开版去掉参考歌曲及歌词。",
+    "rights": "visual-only",
+    "cover": null,
+    "number": 17,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "三种风格-02-pixel-提灯穿过长夜.mp4",
+        "seconds": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 11948457
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "pixel-lantern--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 17.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 6954565
+        },
+        "sha256": "039715b3ca50addcea64ca8e8110c91206274ce133cb209d3c4e980b811d4e8e"
+      }
+    ],
+    "package_asset": "pixel-lantern--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "ce25eeb564e94ec781f2f3a3948de5405894de32e61246b22b9ef25b6959960b"
+  },
+  {
+    "slug": "clay-glow",
+    "title": "小小的我，也会发光",
+    "sources": [
+      "style-trio/03-clay"
+    ],
+    "videos": [
+      "三种风格-03-clay-小小的我，也会发光.mp4"
+    ],
+    "story": "小角色和生长的花，借柔软体积、灯光和近景表达小小的勇气。",
+    "method": "Three.js 黏土网格、指纹法线、关节人物、花朵生长、软阴影与深度景深；参考 sy-styles-20 材料方法后重建场景。公开版移除参考歌曲与歌词。",
+    "rights": "visual-only",
+    "cover": null,
+    "number": 18,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "三种风格-03-clay-小小的我，也会发光.mp4",
+        "seconds": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 18523850
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "clay-glow--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 17.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 3379947
+        },
+        "sha256": "2b27402aab8f9f60318f2da71795f8b7728bf720e7b5f7837f68325c30be6c40"
+      }
+    ],
+    "package_asset": "clay-glow--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "a0d6a07d3a47f7c3ff4595bb45476b046910653d9c314cd4d7fa07147a0a1787"
+  },
+  {
+    "slug": "zero-signal",
+    "title": "零号信号",
+    "sources": [
+      "cool-duo/01-hud"
+    ],
+    "videos": [
+      "炫酷双片-01-hud-零号信号.mp4"
+    ],
+    "story": "城市点云、扫描、仪表和信号在暗色空间中接续出现，形成一段冷峻的未来通信。",
+    "method": "sy-styles-20 风格研究、GPU 点云与 Canvas 仪表混合绘制，统一时间驱动摄像机、扫描和颜色。公开版移除原唱混音及歌词。",
+    "rights": "visual-only",
+    "cover": null,
+    "number": 19,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "炫酷双片-01-hud-零号信号.mp4",
+        "seconds": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 178033070
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "zero-signal--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 17.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 108236815
+        },
+        "sha256": "992b504e159f6e9ace2e49a784bc612787c54591c4c8e92d129b8eaca847b928"
+      }
+    ],
+    "package_asset": "zero-signal--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "0ad511a37eac7afa19191730dab178a9b15895c9b2b0ea94fd39ccb088dc2865"
+  },
+  {
+    "slug": "beyond-midnight",
+    "title": "越过午夜",
+    "sources": [
+      "cool-duo/02-synthwave"
+    ],
+    "videos": [
+      "炫酷双片-02-synthwave-越过午夜.mp4"
+    ],
+    "story": "霓虹地平线、复古未来公路与高速前行的空间感，向午夜之外驶去。",
+    "method": "基于 sy-styles-20 的 synthwave 改编，确定性透视网格、霓虹发光、天空与摄影编排。公开版去除原唱混音与歌词。",
+    "rights": "visual-only",
+    "cover": null,
+    "number": 20,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "炫酷双片-02-synthwave-越过午夜.mp4",
+        "seconds": 17.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 197321020
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "beyond-midnight--public-visual.mp4",
+        "label": "观看：无原声与歌词的公开画面版",
+        "meta": {
+          "seconds": 17.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": false,
+          "bytes": 68927140
+        },
+        "sha256": "df52ebd2ae3add3eef7b94c405a4bee183c11cdb840f8c5decfdb92d548dddfb"
+      }
+    ],
+    "package_asset": "beyond-midnight--editable-project.zip",
+    "audio_files": [],
+    "package_sha256": "84e39632781bc79db1770a5301f9fb6a29ee8a3e25a55613c36c4081ef723536"
+  },
+  {
+    "slug": "tomorrow-open",
+    "title": "明天照常营业",
+    "sources": [
+      "tomorrow-open"
+    ],
+    "videos": [
+      "明天照常营业.mp4"
+    ],
+    "story": "生活不断出题，人物仍然重新开门营业。十八镜头让无奈、荒诞与坚持交错出现。",
+    "method": "60 秒 SVG 音乐叙事，SHOT-LIST 驱动镜头，角色/环境与中英字幕统一时间基准；Josh Woodward《Already There》真实演唱。",
+    "rights": "credited",
+    "cover": "明天照常营业-封面.png",
+    "number": 21,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "明天照常营业.mp4",
+        "seconds": 60.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 16547004
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "tomorrow-open.mp4",
+        "label": "明天照常营业.mp4",
+        "meta": {
+          "seconds": 60.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 16547004
+        },
+        "sha256": "4bec85ecac33402ad0f73bde484186d4591b2ada08311393b7bf5db95d3ecc3b"
+      }
+    ],
+    "package_asset": "tomorrow-open--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source/assets/song.wav",
+        "bytes": 11519822,
+        "sha256": "778ec20e84b32d7677545319486d944d358089dec4c1a20d0c8988cb9e5d9213"
+      }
+    ],
+    "package_sha256": "0ea9a083ba795568fae8c1243cae8c57ddd436a8b74a5f7329fa579e672373d1"
+  },
+  {
+    "slug": "clockwork-town",
+    "title": "发条小城：快乐可以分享",
+    "sources": [
+      "clockwork-town"
+    ],
+    "videos": [
+      "发条小城-快乐可以分享.mp4"
+    ],
+    "story": "敲杯子的小机器人豆叮出门，跳过琴键楼梯，搭起小桥，与朋友组成乐队；最后拉远成为一本桌上绘本。",
+    "method": "实际采用 Lemo crayon-book 材料引擎与部件遮挡、ClaudeAnimationBase 纯时间表演函数、PDoom 章节与音乐时钟；本地人声切片、逐字弹跳字幕与拟音。音乐《开源人之歌》，Richard Lin 作曲/演唱，庄表伟作词，按 CC BY-SA 4.0 分享。",
+    "rights": "cc-by-sa",
+    "cover": "发条小城-封面.jpg",
+    "number": 22,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "发条小城-快乐可以分享.mp4",
+        "seconds": 32.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "audio": true,
+        "bytes": 69040995
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "clockwork-town.mp4",
+        "label": "发条小城-快乐可以分享.mp4",
+        "meta": {
+          "seconds": 32.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "audio": true,
+          "bytes": 69040995
+        },
+        "sha256": "97935f61310b0ce6d010c63c8dd396f6728c006e6a1bef228a9fe0b2a4241762"
+      }
+    ],
+    "package_asset": "clockwork-town--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source/assets/mix.wav",
+        "bytes": 6144078,
+        "sha256": "c962e8d022a33667adf4d49fe39e4fc904531a3dbb628b372a6584434d2c7fd4"
+      },
+      {
+        "path": "source/assets/song.wav",
+        "bytes": 6144078,
+        "sha256": "62e9e4b7f8d96bceb2310e5408639f926f27e47baf37c850836194591cd556fe"
+      }
+    ],
+    "package_sha256": "2b04bbb3a1fd6dedb64007e4f2368840e456bffdbcd3dea9fc3c00435af32876"
+  },
+  {
+    "slug": "phase-shift",
+    "title": "相变 / PHASE SHIFT",
+    "sources": [
+      "phase-shift-20261026"
+    ],
+    "videos": [
+      "相变-PHASE-SHIFT.mp4"
+    ],
+    "story": "粒子在同一空间中聚成星环、三轴轨道、晶格、拓扑结与二十面体，随后爆散并重新找到秩序。",
+    "method": "Three.js/WebGL：52,000 主粒子、1,800 解析短尾、4,800 深景点、真几何晶格与二十面体；确定性 GPU 形态、双尺度辉光、连续摄影。NumPy/SciPy 本地原创 128BPM 电子配乐，无人声。实际使用 Lemo 数学/光学、Base 弹簧与 PDoom 统一时钟方法。",
+    "rights": "original-mit",
+    "cover": "相变-封面.jpg",
+    "number": 23,
+    "source_dirs": [
+      "source"
+    ],
+    "videos_meta": [
+      {
+        "original_name": "相变-PHASE-SHIFT.mp4",
+        "seconds": 30.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "audio": true,
+        "bytes": 118410722
+      }
+    ],
+    "public_videos": [
+      {
+        "asset": "phase-shift.mp4",
+        "label": "相变-PHASE-SHIFT.mp4",
+        "meta": {
+          "seconds": 30.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "30/1",
+          "audio": true,
+          "bytes": 118410722
+        },
+        "sha256": "20b5847db4d72ed7d9d96eae3be73ad091d35e43bf9fe8cd816a5f7752876990"
+      }
+    ],
+    "package_asset": "phase-shift--editable-project.zip",
+    "audio_files": [
+      {
+        "path": "source/assets/score.wav",
+        "bytes": 5760078,
+        "sha256": "22df23c9e1ab873814a43236be2de247ecbed2d040eade3709b632a06354911b"
+      }
+    ],
+    "package_sha256": "6aa08b82cf7994904c7a09f79b966d98e6001fb86e9281a05ca9ecf55e522bff"
+  }
+]

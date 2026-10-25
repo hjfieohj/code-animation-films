@@ -1,0 +1,7 @@
+{
+  "duration": 32.417938,
+  "total_tweens": 1119,
+  "mapped_tweens": 897,
+  "dead_zones": [],
+  "note": "Counts include compiled nested timelines. Offscreen and collision flags on scenery/props were reviewed with actual frames; camera cropping is intentional."
+}

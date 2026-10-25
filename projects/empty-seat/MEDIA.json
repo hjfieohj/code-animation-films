@@ -1,0 +1,16 @@
+{
+  "project": "empty-seat",
+  "archive": "https://github.com/hjfieohj/code-animation-films/releases/download/collection-2026-10-26/empty-seat--editable-project.zip",
+  "files": [
+    {
+      "path": "source-v1/assets/song.wav",
+      "bytes": 5932878,
+      "sha256": "875a042fa17bac08e135e9cbc25b16429ff8c579575c8c4407f9925f7f717eae"
+    },
+    {
+      "path": "source-v2/assets/song.wav",
+      "bytes": 5932878,
+      "sha256": "875a042fa17bac08e135e9cbc25b16429ff8c579575c8c4407f9925f7f717eae"
+    }
+  ]
+}

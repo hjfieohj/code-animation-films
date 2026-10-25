@@ -1,0 +1,61 @@
+{
+  "id": "04",
+  "speaker": "j",
+  "scene": "juliet_ball",
+  "text": "你连我是谁都不知道。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 2.352,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 1478330,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2516250,
+      "duration": 2015830,
+      "text": "连"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4532080,
+      "duration": 1075410,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5742080,
+      "duration": 1612910,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7355000,
+      "duration": 2822500,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10311660,
+      "duration": 1344160,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11790410,
+      "duration": 1209580,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13000000,
+      "duration": 4435410,
+      "text": "知道"
+    }
+  ]
+}

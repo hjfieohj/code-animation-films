@@ -1,0 +1,45 @@
+{
+  "title": "小鸭的三千块奇遇",
+  "duration": 32.458333,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "scenes": 8,
+  "caption_cues": 16,
+  "original_audio_sha256": "60d4a3de2a3e1ab3782faac68628929b0cf74f8d4a6f9615305fb3968e384444",
+  "audio_correlation_to_user_selected_source": 0.9997533642693944,
+  "full_decode": "pass",
+  "video_bytes": 10426424,
+  "check_ok": true,
+  "reviewed_layout_warnings": [
+    {
+      "section": "layout",
+      "code": "container_overflow",
+      "selector": "#s4-camera"
+    },
+    {
+      "section": "layout",
+      "code": "container_overflow",
+      "selector": "#s4-camera > svg:nth-of-type(1) > path:nth-of-type(14)"
+    },
+    {
+      "section": "layout",
+      "code": "container_overflow",
+      "selector": "#s4-camera > svg:nth-of-type(1) > path:nth-of-type(15)"
+    },
+    {
+      "section": "layout",
+      "code": "container_overflow",
+      "selector": "#s4-camera > svg:nth-of-type(1) > path:nth-of-type(19)"
+    },
+    {
+      "section": "layout",
+      "code": "container_overflow",
+      "selector": "#s4-camera > svg:nth-of-type(1) > path:nth-of-type(20)"
+    }
+  ],
+  "visual_review": "Reviewed 11 actual encoded-video frames, including all 8 scenes, opening, brief sad reaction and ending; captions readable and no missing visual layers.",
+  "zip_integrity": "pass"
+}

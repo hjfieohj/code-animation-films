@@ -1,0 +1,163 @@
+{
+  "id": "15",
+  "speaker": "n",
+  "scene": "room",
+  "text": "朱丽叶却被逼着另嫁他人。所有人都替她安排明天，却没人问她，想和谁度过余生。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 7.824,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 5612080,
+      "text": "朱丽叶"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6877500,
+      "duration": 1785830,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8663330,
+      "duration": 1658330,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10449160,
+      "duration": 1785410,
+      "text": "逼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12234580,
+      "duration": 1658330,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14147910,
+      "duration": 1530410,
+      "text": "另"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15678750,
+      "duration": 1530410,
+      "text": "嫁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17336660,
+      "duration": 4591660,
+      "text": "他人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27678750,
+      "duration": 3061250,
+      "text": "所有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30740000,
+      "duration": 2168330,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33163330,
+      "duration": 1530410,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34693750,
+      "duration": 1402910,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36097080,
+      "duration": 1275410,
+      "text": "她"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37627500,
+      "duration": 2550830,
+      "text": "安排"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40306250,
+      "duration": 4847080,
+      "text": "明天"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46811250,
+      "duration": 2295830,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49107080,
+      "duration": 1913330,
+      "text": "没"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51020410,
+      "duration": 1275410,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52423330,
+      "duration": 1785830,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54209160,
+      "duration": 2550830,
+      "text": "她"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58290830,
+      "duration": 2550830,
+      "text": "想"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60841660,
+      "duration": 1530410,
+      "text": "和"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62500000,
+      "duration": 3443750,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66199160,
+      "duration": 2423330,
+      "text": "度过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68750000,
+      "duration": 3699160,
+      "text": "余生"
+    }
+  ]
+}

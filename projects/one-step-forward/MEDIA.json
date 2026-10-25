@@ -1,0 +1,16 @@
+{
+  "project": "one-step-forward",
+  "archive": "https://github.com/hjfieohj/code-animation-films/releases/download/collection-2026-10-26/one-step-forward--editable-project.zip",
+  "files": [
+    {
+      "path": "source-v1/assets/song.wav",
+      "bytes": 6908270,
+      "sha256": "e3a80a718d5ba8e0875722486b8ea4687b451b1b3c30ce2f2389a8ffeb5a1b64"
+    },
+    {
+      "path": "source-v2/assets/song.wav",
+      "bytes": 6908270,
+      "sha256": "e3a80a718d5ba8e0875722486b8ea4687b451b1b3c30ce2f2389a8ffeb5a1b64"
+    }
+  ]
+}

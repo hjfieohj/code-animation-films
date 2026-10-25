@@ -1,0 +1,201 @@
+{
+  "pass": true,
+  "slug": "lost-stars",
+  "seconds": 28.5,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "audio": false,
+  "bytes": 12107887,
+  "sha256": "a3d334a1e453a8156fdabd67cccc6faed70353be03ca66a557c58ec4e5804c80",
+  "seconds_spent": 209.2,
+  "check_scope": "Full-project static lint; startup runtime check at 0.25-0.75s; each visual sub-scene midpoint snapshot (or three continuous scene keyframes); complete encoded decode, duration/resolution/no-audio verification. Original project checks were completed during original delivery.",
+  "snapshot_times": [
+    2.31,
+    6.29,
+    11.65,
+    18.73,
+    25.310000000000002
+  ],
+  "check": {
+    "ok": true,
+    "strict": false,
+    "browserSkipped": false,
+    "lint": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 5,
+      "infoCount": 0,
+      "findings": [
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\lost-stars\\source\\compositions\\act0.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\lost-stars\\source\\compositions\\act1.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\lost-stars\\source\\compositions\\act2.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\lost-stars\\source\\compositions\\act3.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\lost-stars\\source\\compositions\\act4.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        }
+      ],
+      "filesScanned": 7
+    },
+    "runtime": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": []
+    },
+    "layout": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "duration": 28.5,
+      "samples": [
+        0.6
+      ],
+      "transitionSamples": [],
+      "transitionSamplesDropped": 0,
+      "tolerance": 2,
+      "totalIssueCount": 0,
+      "truncated": false
+    },
+    "motion": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "samples": 0
+    },
+    "contrast": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "samples": [
+        0.6
+      ],
+      "checked": 0,
+      "passed": 0
+    },
+    "craft": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "step": 0,
+      "samples": 0
+    },
+    "hdr": {
+      "autoPromotion": null,
+      "inspection": "available"
+    },
+    "snapshots": {
+      "enabled": false,
+      "files": [],
+      "times": [],
+      "findingFiles": []
+    },
+    "scope": {
+      "range": [
+        0.25,
+        0.75
+      ],
+      "hiddenFindings": 0,
+      "notes": [
+        "Static lint and unscoped runtime failures remain project-wide.",
+        "Whole-timeline motion assertions, frozen-sweep detection and craft warnings are skipped for range checks."
+      ]
+    },
+    "saved": {
+      "id": "1575c9b1-5fdf-486c-9b17-9bf6d66d0196",
+      "revision": "894846e1-4ba9-473f-b2d2-891f8558531b",
+      "report": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\lost-stars\\source\\.hyperframes\\artifacts\\checks\\1575c9b1-5fdf-486c-9b17-9bf6d66d0196.json",
+      "attribution": "recorded-revision"
+    },
+    "_meta": {
+      "version": "0.8.199",
+      "latestVersion": "0.8.199",
+      "updateAvailable": false
+    }
+  }
+}

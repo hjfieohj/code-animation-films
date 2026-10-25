@@ -1,0 +1,153 @@
+{
+  "low_resolution": false,
+  "errors": [],
+  "console_errors": [],
+  "frames": [
+    {
+      "time": 0.3,
+      "file": "high-00-0.30.png",
+      "seconds": 0.509
+    },
+    {
+      "time": 1.5,
+      "file": "high-01-1.50.png",
+      "seconds": 0.405
+    },
+    {
+      "time": 4.8,
+      "file": "high-02-4.80.png",
+      "seconds": 0.333
+    },
+    {
+      "time": 8.8,
+      "file": "high-03-8.80.png",
+      "seconds": 0.352
+    },
+    {
+      "time": 12.4,
+      "file": "high-04-12.40.png",
+      "seconds": 0.427
+    },
+    {
+      "time": 13.5,
+      "file": "high-05-13.50.png",
+      "seconds": 0.532
+    },
+    {
+      "time": 15.9,
+      "file": "high-06-15.90.png",
+      "seconds": 0.32
+    },
+    {
+      "time": 18.4,
+      "file": "high-07-18.40.png",
+      "seconds": 0.531
+    },
+    {
+      "time": 19.3,
+      "file": "high-08-19.30.png",
+      "seconds": 0.402
+    },
+    {
+      "time": 21.8,
+      "file": "high-09-21.80.png",
+      "seconds": 0.547
+    },
+    {
+      "time": 23.8,
+      "file": "high-10-23.80.png",
+      "seconds": 0.4
+    },
+    {
+      "time": 26.9,
+      "file": "high-11-26.90.png",
+      "seconds": 0.406
+    },
+    {
+      "time": 29.3,
+      "file": "high-12-29.30.png",
+      "seconds": 0.388
+    }
+  ],
+  "seek": [
+    {
+      "time": 4.8,
+      "mean": 0.0,
+      "p99": 0.0,
+      "pass": true
+    },
+    {
+      "time": 13.5,
+      "mean": 0.0,
+      "p99": 0.0,
+      "pass": true
+    },
+    {
+      "time": 19.3,
+      "mean": 0.0,
+      "p99": 0.0,
+      "pass": true
+    },
+    {
+      "time": 29.3,
+      "mean": 0.0,
+      "p99": 0.0,
+      "pass": true
+    }
+  ],
+  "setup_seconds": 0.818,
+  "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009BC4) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "cues": {
+    "duration": 30,
+    "fps": 30,
+    "bpm": 128,
+    "beat": 0.46875,
+    "stages": [
+      {
+        "t": 0,
+        "shape": 0,
+        "bar": 0
+      },
+      {
+        "t": 3.75,
+        "shape": 1,
+        "bar": 2
+      },
+      {
+        "t": 7.5,
+        "shape": 2,
+        "bar": 4
+      },
+      {
+        "t": 11.25,
+        "shape": 3,
+        "bar": 6
+      },
+      {
+        "t": 15,
+        "shape": 4,
+        "bar": 8
+      },
+      {
+        "t": 18.75,
+        "shape": 5,
+        "bar": 10
+      },
+      {
+        "t": 22.5,
+        "shape": 6,
+        "bar": 12
+      },
+      {
+        "t": 26.25,
+        "shape": 7,
+        "bar": 14
+      }
+    ],
+    "particles": 52000,
+    "trails": 1800,
+    "ambient": 4800,
+    "signature": 13.1,
+    "geometryFaces": 20
+  }
+}

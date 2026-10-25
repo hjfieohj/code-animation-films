@@ -1,0 +1,377 @@
+{
+  "repository": "https://github.com/hjfieohj/code-animation-films",
+  "tag": "collection-2026-10-26",
+  "assets": [
+    {
+      "asset": "unsent--v1.mp4",
+      "bytes": 5360191,
+      "sha256": "05697978cd556bf10850817c648cbe39f5709d8e01b686456fc0035a4a9e5508",
+      "project": "unsent",
+      "type": "video"
+    },
+    {
+      "asset": "unsent--v2.mp4",
+      "bytes": 5348984,
+      "sha256": "d281174e1f711b411bee628b5cac3e3128eaf1f2bd48ba3b7f52c73589e101e0",
+      "project": "unsent",
+      "type": "video"
+    },
+    {
+      "asset": "unsent--v3.mp4",
+      "bytes": 4741072,
+      "sha256": "32f2fa3ac4b28dc62c37d056a2bfb7707c82c5d650290d551c2cb6febbc20df3",
+      "project": "unsent",
+      "type": "video"
+    },
+    {
+      "asset": "unsent--editable-project.zip",
+      "bytes": 43729726,
+      "sha256": "8ae73867b125bfc60ebbe93e1f524e320a0264e964d968797c9e9ba62a32f643",
+      "project": "unsent",
+      "type": "source"
+    },
+    {
+      "asset": "today-no-rush--v1.mp4",
+      "bytes": 5121971,
+      "sha256": "5a604b49780193dcbd38a2245a2f1689fcb7077a3a03bc0852cc1fa0af308f0d",
+      "project": "today-no-rush",
+      "type": "video"
+    },
+    {
+      "asset": "today-no-rush--v2.mp4",
+      "bytes": 8931540,
+      "sha256": "82320ba786fa9f85e268c4a8b427e2cfdbbcabe535af93742784d6cd74aceb0e",
+      "project": "today-no-rush",
+      "type": "video"
+    },
+    {
+      "asset": "today-no-rush--editable-project.zip",
+      "bytes": 16817132,
+      "sha256": "fd919e57022c184d53e38edd9ea1cedf66e8ce9946048a8a74dd34e96d5de05e",
+      "project": "today-no-rush",
+      "type": "source"
+    },
+    {
+      "asset": "empty-seat--v1.mp4",
+      "bytes": 2635625,
+      "sha256": "47b497e9cfdf479146f378f4496134a9d723499626bac947372f66cd666385c9",
+      "project": "empty-seat",
+      "type": "video"
+    },
+    {
+      "asset": "empty-seat--v2.mp4",
+      "bytes": 4037392,
+      "sha256": "70bb69cecbc130629615575bfb991b6b7340b87d0a38130d321cfde1876bbb4f",
+      "project": "empty-seat",
+      "type": "video"
+    },
+    {
+      "asset": "empty-seat--editable-project.zip",
+      "bytes": 11665169,
+      "sha256": "281e32876be6713a46cd75f917ca03925036a1194b2ecbcd009ddf0e8d3e1588",
+      "project": "empty-seat",
+      "type": "source"
+    },
+    {
+      "asset": "one-step-forward--v1.mp4",
+      "bytes": 3059132,
+      "sha256": "c8bb79a74707acab67220e776f03ca64c482510494375996e8aab661a06701ad",
+      "project": "one-step-forward",
+      "type": "video"
+    },
+    {
+      "asset": "one-step-forward--v2.mp4",
+      "bytes": 5104660,
+      "sha256": "518dcef943b26319b3df0cc2086757f2ba6170c5966f9794636c5371fabf8555",
+      "project": "one-step-forward",
+      "type": "video"
+    },
+    {
+      "asset": "one-step-forward--editable-project.zip",
+      "bytes": 13813225,
+      "sha256": "3f44a20a74e7907c0d4c5b2de6476b1d1b28198094c87ad3d23a9cbb2279ef1c",
+      "project": "one-step-forward",
+      "type": "source"
+    },
+    {
+      "asset": "tasting-life--v1.mp4",
+      "bytes": 2871950,
+      "sha256": "e33cbc56cbd70e4fc07e02eded109b7fc9206251b06f9140ad2f3b5019faeb6d",
+      "project": "tasting-life",
+      "type": "video"
+    },
+    {
+      "asset": "tasting-life--v2.mp4",
+      "bytes": 5041684,
+      "sha256": "09a66ac7ed82bb2ebe9fddf9824cbcb0e21c61a809513d2b1f83fd51cc944dee",
+      "project": "tasting-life",
+      "type": "video"
+    },
+    {
+      "asset": "tasting-life--editable-project.zip",
+      "bytes": 13612771,
+      "sha256": "e6acc67b8c265f6936766d24cffe777e417867c6f5c581d7671e14932c38a3bc",
+      "project": "tasting-life",
+      "type": "source"
+    },
+    {
+      "asset": "emotion-anthology--v1.mp4",
+      "bytes": 14796580,
+      "sha256": "7502cd8951a8ab153bdecaff4c9efd195c2d69ec83cc278638e2f3385fccc7cc",
+      "project": "emotion-anthology",
+      "type": "video"
+    },
+    {
+      "asset": "emotion-anthology--v2.mp4",
+      "bytes": 24223307,
+      "sha256": "147e4a51bc41329c4c731ab2b2c4d8d2f73a0e9b56544bf96dbfad6dadd7a61e",
+      "project": "emotion-anthology",
+      "type": "video"
+    },
+    {
+      "asset": "codex-life.mp4",
+      "bytes": 25041282,
+      "sha256": "d78e8a9c13e1efacb0ddb6e0bf5c7e4819a02905ae9bdd81750cb4a196bf0a38",
+      "project": "codex-life",
+      "type": "video"
+    },
+    {
+      "asset": "codex-life--editable-project.zip",
+      "bytes": 11522031,
+      "sha256": "62cbafbc9dffe19e92e10e8d06b0685044e56bf2dc3d2f918dc682e764866f90",
+      "project": "codex-life",
+      "type": "source"
+    },
+    {
+      "asset": "late-letter--v1.mp4",
+      "bytes": 86291786,
+      "sha256": "a29e8e4533a2bec89f01e9fe481112a16e10db6f36c5a14d4f22630edbb026dc",
+      "project": "late-letter",
+      "type": "video"
+    },
+    {
+      "asset": "late-letter--v2.mp4",
+      "bytes": 110367480,
+      "sha256": "f1bb61c9e201d7c1b1a5cd3dc4c2cb80b79ddb4a462c9022867b4b967c512a0c",
+      "project": "late-letter",
+      "type": "video"
+    },
+    {
+      "asset": "late-letter--editable-project.zip",
+      "bytes": 151389694,
+      "sha256": "f70932782c50186bee6d58f475bd5211256fec887638a56df9914ea7bd2c5de2",
+      "project": "late-letter",
+      "type": "source"
+    },
+    {
+      "asset": "duck-adventure--public-visual.mp4",
+      "bytes": 4823131,
+      "sha256": "0b79cfc025f51933f72dd3e734c5ef4cd0c5f8f7bb64180f92264863a5693f6b",
+      "project": "duck-adventure",
+      "type": "video"
+    },
+    {
+      "asset": "duck-adventure--editable-project.zip",
+      "bytes": 257135,
+      "sha256": "5f64e946f8bff2f6c9c8646ef9d487db2c5dbc1a6a6327580f819dd22f01a0dd",
+      "project": "duck-adventure",
+      "type": "source"
+    },
+    {
+      "asset": "anime-study.mp4",
+      "bytes": 288590,
+      "sha256": "c6ea27869552c9d3d75956d6f5bb10f93d2809981cda9878ccb35a48f631f5a9",
+      "project": "anime-study",
+      "type": "video"
+    },
+    {
+      "asset": "anime-study--editable-project.zip",
+      "bytes": 647415,
+      "sha256": "61378e52e33ce409a40ebc626587c9accde6eb8f95a32dc3e9dc2c940d6c943e",
+      "project": "anime-study",
+      "type": "source"
+    },
+    {
+      "asset": "send-sunshine--public-visual.mp4",
+      "bytes": 14532916,
+      "sha256": "458ec69979f72730257b9f546a10156fe63b611f4efc13d6a89e686ba15e89cd",
+      "project": "send-sunshine",
+      "type": "video"
+    },
+    {
+      "asset": "send-sunshine--editable-project.zip",
+      "bytes": 248852,
+      "sha256": "ce9656d09431a905c56dfa5ac43a28e10233ba6d3bebcfaeffa1580ead76e53a",
+      "project": "send-sunshine",
+      "type": "source"
+    },
+    {
+      "asset": "sunshine-post--public-visual.mp4",
+      "bytes": 14601005,
+      "sha256": "47ff23a0c94c3e46d0ca6133e9c5b22f8b2be1f46dec624d842a8cac4d99e772",
+      "project": "sunshine-post",
+      "type": "video"
+    },
+    {
+      "asset": "sunshine-post--editable-project.zip",
+      "bytes": 4712974,
+      "sha256": "38b11252836227b6231cbc8a5f1cef8fa8e77933bfd1be021fa6417d0be72308",
+      "project": "sunshine-post",
+      "type": "source"
+    },
+    {
+      "asset": "memory-save--public-visual.mp4",
+      "bytes": 17263121,
+      "sha256": "16a382b0d0eda2441fe11cb340ce60fd00c354a3b9e6fbcce86c0061c9b32b26",
+      "project": "memory-save",
+      "type": "video"
+    },
+    {
+      "asset": "memory-save--editable-project.zip",
+      "bytes": 7007209,
+      "sha256": "133a19c902eddc23fdac98b18d0489665f1681b8b75c3bbe04c0d92ace08c36b",
+      "project": "memory-save",
+      "type": "source"
+    },
+    {
+      "asset": "memory-road--public-visual.mp4",
+      "bytes": 14374465,
+      "sha256": "53e23db3ee3a039853aff5caa6e68883f9e7ffbccba71fd7a66ae3a09312785d",
+      "project": "memory-road",
+      "type": "video"
+    },
+    {
+      "asset": "memory-road--editable-project.zip",
+      "bytes": 666384,
+      "sha256": "1f1ba8834ba4de2adb292aad4beb1507e80b09ad698f3e774d10f2c94fb98a77",
+      "project": "memory-road",
+      "type": "source"
+    },
+    {
+      "asset": "lost-stars--public-visual.mp4",
+      "bytes": 12107887,
+      "sha256": "a3d334a1e453a8156fdabd67cccc6faed70353be03ca66a557c58ec4e5804c80",
+      "project": "lost-stars",
+      "type": "video"
+    },
+    {
+      "asset": "lost-stars--editable-project.zip",
+      "bytes": 209937,
+      "sha256": "5d8ba902378908823b9108d7047bfc5294c2ecad8aa911818dc99540378f7865",
+      "project": "lost-stars",
+      "type": "source"
+    },
+    {
+      "asset": "collage-spring--public-visual.mp4",
+      "bytes": 48723496,
+      "sha256": "b6d706c55e78d098318d8f2a08041ceced7a74afc8756468a611aae2188bf94d",
+      "project": "collage-spring",
+      "type": "video"
+    },
+    {
+      "asset": "collage-spring--editable-project.zip",
+      "bytes": 693987,
+      "sha256": "7b70c729a501b6673720f4659cf4d9bdcfc2fa9303fba7f1a3c73ca5b61910ee",
+      "project": "collage-spring",
+      "type": "source"
+    },
+    {
+      "asset": "pixel-lantern--public-visual.mp4",
+      "bytes": 6954565,
+      "sha256": "039715b3ca50addcea64ca8e8110c91206274ce133cb209d3c4e980b811d4e8e",
+      "project": "pixel-lantern",
+      "type": "video"
+    },
+    {
+      "asset": "pixel-lantern--editable-project.zip",
+      "bytes": 433630,
+      "sha256": "ce25eeb564e94ec781f2f3a3948de5405894de32e61246b22b9ef25b6959960b",
+      "project": "pixel-lantern",
+      "type": "source"
+    },
+    {
+      "asset": "clay-glow--public-visual.mp4",
+      "bytes": 3379947,
+      "sha256": "2b27402aab8f9f60318f2da71795f8b7728bf720e7b5f7837f68325c30be6c40",
+      "project": "clay-glow",
+      "type": "video"
+    },
+    {
+      "asset": "clay-glow--editable-project.zip",
+      "bytes": 537274,
+      "sha256": "a0d6a07d3a47f7c3ff4595bb45476b046910653d9c314cd4d7fa07147a0a1787",
+      "project": "clay-glow",
+      "type": "source"
+    },
+    {
+      "asset": "zero-signal--public-visual.mp4",
+      "bytes": 108236815,
+      "sha256": "992b504e159f6e9ace2e49a784bc612787c54591c4c8e92d129b8eaca847b928",
+      "project": "zero-signal",
+      "type": "video"
+    },
+    {
+      "asset": "zero-signal--editable-project.zip",
+      "bytes": 453148,
+      "sha256": "0ad511a37eac7afa19191730dab178a9b15895c9b2b0ea94fd39ccb088dc2865",
+      "project": "zero-signal",
+      "type": "source"
+    },
+    {
+      "asset": "beyond-midnight--public-visual.mp4",
+      "bytes": 68927140,
+      "sha256": "df52ebd2ae3add3eef7b94c405a4bee183c11cdb840f8c5decfdb92d548dddfb",
+      "project": "beyond-midnight",
+      "type": "video"
+    },
+    {
+      "asset": "beyond-midnight--editable-project.zip",
+      "bytes": 381930,
+      "sha256": "84e39632781bc79db1770a5301f9fb6a29ee8a3e25a55613c36c4081ef723536",
+      "project": "beyond-midnight",
+      "type": "source"
+    },
+    {
+      "asset": "tomorrow-open.mp4",
+      "bytes": 16547004,
+      "sha256": "4bec85ecac33402ad0f73bde484186d4591b2ada08311393b7bf5db95d3ecc3b",
+      "project": "tomorrow-open",
+      "type": "video"
+    },
+    {
+      "asset": "tomorrow-open--editable-project.zip",
+      "bytes": 11535353,
+      "sha256": "0ea9a083ba795568fae8c1243cae8c57ddd436a8b74a5f7329fa579e672373d1",
+      "project": "tomorrow-open",
+      "type": "source"
+    },
+    {
+      "asset": "clockwork-town.mp4",
+      "bytes": 69040995,
+      "sha256": "97935f61310b0ce6d010c63c8dd396f6728c006e6a1bef228a9fe0b2a4241762",
+      "project": "clockwork-town",
+      "type": "video"
+    },
+    {
+      "asset": "clockwork-town--editable-project.zip",
+      "bytes": 11083551,
+      "sha256": "2b04bbb3a1fd6dedb64007e4f2368840e456bffdbcd3dea9fc3c00435af32876",
+      "project": "clockwork-town",
+      "type": "source"
+    },
+    {
+      "asset": "phase-shift.mp4",
+      "bytes": 118410722,
+      "sha256": "20b5847db4d72ed7d9d96eae3be73ad091d35e43bf9fe8cd816a5f7752876990",
+      "project": "phase-shift",
+      "type": "video"
+    },
+    {
+      "asset": "phase-shift--editable-project.zip",
+      "bytes": 5854646,
+      "sha256": "6aa08b82cf7994904c7a09f79b966d98e6001fb86e9281a05ca9ecf55e522bff",
+      "project": "phase-shift",
+      "type": "source"
+    }
+  ]
+}

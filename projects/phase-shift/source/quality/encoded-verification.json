@@ -1,0 +1,83 @@
+{
+  "pass": true,
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "900"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "1407"
+      }
+    ],
+    "format": {
+      "duration": "30.000000",
+      "size": "118410722"
+    }
+  },
+  "full_decode": "pass",
+  "blank_black_frames": [],
+  "audio_alignment": [
+    {
+      "seconds": 2,
+      "lag_ms": 0.0,
+      "correlation": 0.9998775867088172
+    },
+    {
+      "seconds": 13,
+      "lag_ms": 0.0,
+      "correlation": 0.999535197183545
+    },
+    {
+      "seconds": 25,
+      "lag_ms": 0.0,
+      "correlation": 0.9997386033344987
+    }
+  ],
+  "motion_strips": [
+    {
+      "start": 7.35,
+      "adjacent_rgb_delta": [
+        0.9350925925925926,
+        16.900063657407408,
+        14.424346064814815,
+        2.614641203703704,
+        1.8391145833333333
+      ]
+    },
+    {
+      "start": 18.62,
+      "adjacent_rgb_delta": [
+        4.214670138888889,
+        12.343142361111111,
+        10.391869212962963,
+        4.117853009259259,
+        3.9223090277777777
+      ]
+    }
+  ],
+  "loudness": {
+    "input_i": "-15.12",
+    "input_tp": "-1.93",
+    "input_lra": "0.70",
+    "input_thresh": "-25.12",
+    "output_i": "-13.94",
+    "output_tp": "-1.50",
+    "output_lra": "0.60",
+    "output_thresh": "-23.94",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.06"
+  },
+  "sha256": "20b5847db4d72ed7d9d96eae3be73ad091d35e43bf9fe8cd816a5f7752876990"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "assets/song.wav",
+    "role": "用户已指定的参考片段人声与伴奏",
+    "sha256": "d648544a49196eaa7318faaa684f137313718dd2dfcd9af5805d4c5a77c053ff",
+    "bytes": 10043164
+  },
+  {
+    "file": "assets/body.woff2",
+    "role": "中文字幕",
+    "sha256": "68a3daaba84f453bd8f14499cc8e4b277ac02600827e2123b8200d74dc0fcc88",
+    "bytes": 32368
+  },
+  {
+    "file": "assets/title.woff2",
+    "role": "片名与相册标题",
+    "sha256": "e5e34dd22afcc703dd72dba1d15feba527a931a24b381a9726abdd1999d961a3",
+    "bytes": 42184
+  }
+]

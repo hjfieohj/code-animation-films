@@ -1,0 +1,52 @@
+[
+  {
+    "time": 1.2916666666666667,
+    "expected_accent_x": 188.0,
+    "encoded_accent_x": 188.0,
+    "delta_px": 0.0,
+    "pass": true,
+    "active": [
+      "自"
+    ]
+  },
+  {
+    "time": 8.791666666666666,
+    "expected_accent_x": 267.0,
+    "encoded_accent_x": 266.0,
+    "delta_px": 1.0,
+    "pass": true,
+    "active": [
+      "为"
+    ]
+  },
+  {
+    "time": 16.208333333333332,
+    "expected_accent_x": 358.0,
+    "encoded_accent_x": 359.0,
+    "delta_px": 1.0,
+    "pass": true,
+    "active": [
+      "来，"
+    ]
+  },
+  {
+    "time": 22.791666666666668,
+    "expected_accent_x": 311.0,
+    "encoded_accent_x": 310.0,
+    "delta_px": 1.0,
+    "pass": true,
+    "active": [
+      "幕，"
+    ]
+  },
+  {
+    "time": 27.416666666666668,
+    "expected_accent_x": 436.0,
+    "encoded_accent_x": 438.0,
+    "delta_px": 2.0,
+    "pass": true,
+    "active": [
+      "牙"
+    ]
+  }
+]

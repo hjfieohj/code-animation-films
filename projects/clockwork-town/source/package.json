@@ -1,0 +1,10 @@
+{
+  "name": "clockwork-town",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.193 preview",
+    "check": "npx --yes hyperframes@0.8.193 check",
+    "render": "npx --yes hyperframes@0.8.193 render --fps 24 --quality delivery --crf 22 --workers 1"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 31
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 209,
+        "selector": "#s29-stage",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -1207.85,
+          "top": -189.96,
+          "right": 3005.94,
+          "bottom": 1304.95,
+          "width": 4213.78,
+          "height": 1494.91
+        },
+        "containerSelector": "#s29-camera > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": -322.46,
+          "top": -73.17,
+          "right": 1919.91,
+          "bottom": 1188.16,
+          "width": 2242.37,
+          "height": 1261.33
+        },
+        "overflow": {
+          "left": 885.39,
+          "right": 1086.03,
+          "top": 116.79,
+          "bottom": 116.79
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s29.html",
+        "bbox": {
+          "x": -1207.85,
+          "y": -189.96,
+          "width": 4213.78,
+          "height": 1494.91
+        },
+        "firstSeen": 209,
+        "lastSeen": 215.312,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          209,
+          212,
+          215.312
+        ]
+      }
+    ],
+    "duration": 215.392,
+    "samples": [
+      209,
+      212,
+      215.312
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      209,
+      212,
+      215.312
+    ],
+    "checked": 6,
+    "passed": 6
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "d6f3f461-6edf-4ada-8b4e-f762d2fdd662",
+    "revision": "f96cf53a-14ef-40b3-9826-d03701523d0e",
+    "report": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\romeo-juliet-v2\\.hyperframes\\artifacts\\checks\\d6f3f461-6edf-4ada-8b4e-f762d2fdd662.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.8.181",
+    "latestVersion": "0.8.181",
+    "updateAvailable": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "errors": [],
+  "has_full_video": true,
+  "fragment_bytes": 992489,
+  "initial": {
+    "duration": 30.024,
+    "paused": true,
+    "controls": true,
+    "muted": false,
+    "videoWidth": 480,
+    "videoHeight": 270,
+    "codec": "probably"
+  },
+  "playing": {
+    "currentTime": 1.255052,
+    "paused": false,
+    "audioBytes": 8827,
+    "videoBytes": 65428,
+    "muted": false,
+    "error": null
+  },
+  "mobile": {
+    "left": 0,
+    "right": 308,
+    "window": 308,
+    "overflow": false
+  },
+  "ending": {
+    "time": 30.024,
+    "ended": true
+  },
+  "pass": true
+}

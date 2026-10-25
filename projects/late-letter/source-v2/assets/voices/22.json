@@ -1,0 +1,79 @@
+{
+  "id": "22",
+  "speaker": "r",
+  "scene": "romeo_crypt",
+  "text": "你的手，怎么还是温的？朱丽叶，醒一醒。看看我。",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-5%",
+  "pitch": "+0Hz",
+  "name": "罗密欧",
+  "duration": 6.96,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1026250,
+      "duration": 2368330,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3394580,
+      "duration": 1052500,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4447500,
+      "duration": 4078750,
+      "text": "手"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12342080,
+      "duration": 2236660,
+      "text": "怎么"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14710410,
+      "duration": 2236660,
+      "text": "还是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17078750,
+      "duration": 1710410,
+      "text": "温"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18789580,
+      "duration": 2368330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27105410,
+      "duration": 7368330,
+      "text": "朱丽叶"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37763330,
+      "duration": 8289580,
+      "text": "醒一醒"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51973750,
+      "duration": 3815830,
+      "text": "看看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55789580,
+      "duration": 4605410,
+      "text": "我"
+    }
+  ]
+}

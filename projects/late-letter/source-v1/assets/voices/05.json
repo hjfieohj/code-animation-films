@@ -1,0 +1,73 @@
+{
+  "id": "05",
+  "speaker": "r",
+  "scene": "hands",
+  "text": "那就先别告诉我。今晚，我只想认识你。",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-5%",
+  "pitch": "+0Hz",
+  "name": "罗密欧",
+  "duration": 4.752,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1026250,
+      "duration": 3026250,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4052500,
+      "duration": 789580,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4973750,
+      "duration": 1710410,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6684160,
+      "duration": 1052500,
+      "text": "别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7868330,
+      "duration": 2763330,
+      "text": "告诉"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10631660,
+      "duration": 2500000,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19078750,
+      "duration": 5000000,
+      "text": "今晚"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28552500,
+      "duration": 1578750,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30131660,
+      "duration": 921250,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31184160,
+      "duration": 7105410,
+      "text": "想认识你"
+    }
+  ]
+}

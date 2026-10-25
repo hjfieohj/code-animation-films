@@ -1,0 +1,139 @@
+{
+  "id": "28",
+  "speaker": "n",
+  "scene": "dawn",
+  "text": "直到两个人的声音都消失，两家人才终于放下仇恨。可是这一次，和解来得太迟。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 7.896,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1007500,
+      "duration": 3826660,
+      "text": "直到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5089160,
+      "duration": 2423330,
+      "text": "两个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7512910,
+      "duration": 1020410,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8533330,
+      "duration": 765410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9425830,
+      "duration": 3061250,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12742500,
+      "duration": 1147910,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13890410,
+      "duration": 4974580,
+      "text": "消失"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21288330,
+      "duration": 2550830,
+      "text": "两"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23839160,
+      "duration": 1275410,
+      "text": "家"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25242500,
+      "duration": 5102080,
+      "text": "人才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31237080,
+      "duration": 4591660,
+      "text": "终于"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35956660,
+      "duration": 3571250,
+      "text": "放下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39655410,
+      "duration": 4081660,
+      "text": "仇恨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49617500,
+      "duration": 3188750,
+      "text": "可是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52933750,
+      "duration": 1402910,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54336660,
+      "duration": 3826660,
+      "text": "一次"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59566250,
+      "duration": 5357080,
+      "text": "和解"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65178750,
+      "duration": 1402910,
+      "text": "来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66581660,
+      "duration": 765410,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67474580,
+      "duration": 2168330,
+      "text": "太"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69642910,
+      "duration": 3443750,
+      "text": "迟"
+    }
+  ]
+}

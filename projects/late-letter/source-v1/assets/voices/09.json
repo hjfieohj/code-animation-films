@@ -1,0 +1,121 @@
+{
+  "id": "09",
+  "speaker": "j",
+  "scene": "juliet_moon",
+  "text": "别向月亮起誓，它每夜都在变。明天，你还会像今晚一样吗？",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 6.672,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 1881660,
+      "text": "别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2919160,
+      "duration": 2016250,
+      "text": "向"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5204160,
+      "duration": 3225830,
+      "text": "月亮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8564580,
+      "duration": 6182910,
+      "text": "起誓"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17166660,
+      "duration": 1612910,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18914160,
+      "duration": 2553750,
+      "text": "每"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21467910,
+      "duration": 1747500,
+      "text": "夜"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23349580,
+      "duration": 1747080,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25096660,
+      "duration": 2150410,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27247500,
+      "duration": 3091250,
+      "text": "变"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36424580,
+      "duration": 5914160,
+      "text": "明天"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45161250,
+      "duration": 806250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46102080,
+      "duration": 1478330,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47580830,
+      "duration": 1478330,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49059160,
+      "duration": 2016250,
+      "text": "像"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51344160,
+      "duration": 3494580,
+      "text": "今晚"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54972910,
+      "duration": 2957080,
+      "text": "一样"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57930000,
+      "duration": 2688330,
+      "text": "吗"
+    }
+  ]
+}

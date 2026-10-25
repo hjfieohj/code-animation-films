@@ -1,0 +1,127 @@
+{
+  "id": "16",
+  "speaker": "j",
+  "scene": "juliet_room",
+  "text": "你们说这是为我好。可如果连爱谁都不能决定，这还是我的人生吗？",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 7.104,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 2419160,
+      "text": "你们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3457080,
+      "duration": 3763330,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8430000,
+      "duration": 1478330,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9908750,
+      "duration": 1209580,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11252500,
+      "duration": 1612910,
+      "text": "为"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12865410,
+      "duration": 1612910,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14478330,
+      "duration": 4032080,
+      "text": "好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24596660,
+      "duration": 1881660,
+      "text": "可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26612910,
+      "duration": 2957080,
+      "text": "如果"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29570000,
+      "duration": 1747500,
+      "text": "连"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31451660,
+      "duration": 2285000,
+      "text": "爱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33736660,
+      "duration": 3629160,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38306250,
+      "duration": 1209580,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39650410,
+      "duration": 2688330,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42472910,
+      "duration": 4838750,
+      "text": "决定"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50806250,
+      "duration": 1478330,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52285000,
+      "duration": 3360410,
+      "text": "还是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55779580,
+      "duration": 6451660,
+      "text": "我的人生"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62231250,
+      "duration": 2688330,
+      "text": "吗"
+    }
+  ]
+}

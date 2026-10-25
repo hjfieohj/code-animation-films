@@ -1,0 +1,16 @@
+{
+  "project": "clockwork-town",
+  "archive": "https://github.com/hjfieohj/code-animation-films/releases/download/collection-2026-10-26/clockwork-town--editable-project.zip",
+  "files": [
+    {
+      "path": "source/assets/mix.wav",
+      "bytes": 6144078,
+      "sha256": "c962e8d022a33667adf4d49fe39e4fc904531a3dbb628b372a6584434d2c7fd4"
+    },
+    {
+      "path": "source/assets/song.wav",
+      "bytes": 6144078,
+      "sha256": "62e9e4b7f8d96bceb2310e5408639f926f27e47baf37c850836194591cd556fe"
+    }
+  ]
+}

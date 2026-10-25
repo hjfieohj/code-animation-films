@@ -1,0 +1,729 @@
+{
+  "pass": true,
+  "slug": "sunshine-post",
+  "seconds": 45.833333,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "audio": false,
+  "bytes": 14601005,
+  "sha256": "47ff23a0c94c3e46d0ca6133e9c5b22f8b2be1f46dec624d842a8cac4d99e772",
+  "seconds_spent": 516.8,
+  "check": {
+    "ok": true,
+    "strict": false,
+    "browserSkipped": false,
+    "lint": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 13,
+      "infoCount": 0,
+      "findings": [
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s0.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s1.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s10.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s11.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s2.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s3.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s4.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s5.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s6.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s7.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s8.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\s9.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        },
+        {
+          "code": "subcomposition_style_outside_template",
+          "severity": "warning",
+          "message": "<style> sits outside this sub-composition's <template>. Mounting keeps only the template's content, so these styles never apply in preview, snapshot or render.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\compositions\\transitions.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0,
+          "fixHint": "Move it inside <template>, next to the composition root."
+        }
+      ],
+      "filesScanned": 15
+    },
+    "runtime": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": []
+    },
+    "layout": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "duration": 45.833333,
+      "samples": [
+        0.6,
+        21.542,
+        45.183
+      ],
+      "transitionSamples": [],
+      "transitionSamplesDropped": 0,
+      "tolerance": 2,
+      "totalIssueCount": 0,
+      "truncated": false
+    },
+    "motion": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "samples": 0
+    },
+    "contrast": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "samples": [
+        0.6,
+        21.542,
+        45.183
+      ],
+      "checked": 5,
+      "passed": 5
+    },
+    "craft": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 14,
+      "infoCount": 0,
+      "findings": [
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"一份关于守护与想念的投递\" renders at 27 px for 1.00 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "一份关于守护与想念的投递",
+          "selector": "g.camera > text:nth-of-type(2)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s0.html",
+          "bbox": {
+            "x": 185,
+            "y": 194,
+            "width": 324,
+            "height": 39
+          },
+          "time": 0,
+          "times": [
+            0
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 0.999,
+          "elements": [
+            {
+              "selector": "g.camera > text:nth-of-type(2)",
+              "text": "一份关于守护与想念的投递",
+              "fontPx": 27,
+              "time": 0,
+              "seconds": 0.999
+            }
+          ]
+        },
+        {
+          "code": "film_silent",
+          "severity": "warning",
+          "message": "This 46 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {},
+          "sourceFile": "index.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "time": 0
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"守护一朵心事\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "守护一朵心事",
+          "selector": "#shot-1 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s1.html",
+          "bbox": {
+            "x": 0,
+            "y": 114,
+            "width": 144.52,
+            "height": 39
+          },
+          "time": 5.495,
+          "times": [
+            5.495
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.624,
+          "elements": [
+            {
+              "selector": "#shot-1 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "守护一朵心事",
+              "fontPx": 27,
+              "time": 5.495,
+              "seconds": 1.624
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"脚印会发光\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "脚印会发光",
+          "selector": "#shot-2 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s2.html",
+          "bbox": {
+            "x": 0,
+            "y": 114,
+            "width": 113.52,
+            "height": 39
+          },
+          "time": 8.992,
+          "times": [
+            8.992
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.623,
+          "elements": [
+            {
+              "selector": "#shot-2 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "脚印会发光",
+              "fontPx": 27,
+              "time": 8.992,
+              "seconds": 1.623
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"把风景折起来\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "把风景折起来",
+          "selector": "#shot-3 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s3.html",
+          "bbox": {
+            "x": 0,
+            "y": 114,
+            "width": 66.09,
+            "height": 39
+          },
+          "time": 12.988,
+          "times": [
+            12.988
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.624,
+          "elements": [
+            {
+              "selector": "#shot-3 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "把风景折起来",
+              "fontPx": 27,
+              "time": 12.988,
+              "seconds": 1.624
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"收集想念\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "收集想念",
+          "selector": "#shot-4 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s4.html",
+          "bbox": {
+            "x": 0,
+            "y": 114,
+            "width": 57.16,
+            "height": 39
+          },
+          "time": 16.61,
+          "times": [
+            16.61
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.624,
+          "elements": [
+            {
+              "selector": "#shot-4 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "收集想念",
+              "fontPx": 27,
+              "time": 16.61,
+              "seconds": 1.624
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"晴天\" at 1 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "晴天",
+          "selector": "g.postmark > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s5.html",
+          "bbox": {
+            "x": 1403.74,
+            "y": 384.1,
+            "width": 1.8,
+            "height": 1.48
+          },
+          "time": 21.231,
+          "times": [
+            20.606,
+            21.231
+          ],
+          "fontPx": 0.78,
+          "floorPx": 28,
+          "seconds": 0.999,
+          "elements": [
+            {
+              "selector": "g.postmark > text:nth-of-type(1)",
+              "text": "晴天",
+              "fontPx": 0.78,
+              "time": 21.231,
+              "seconds": 0.999
+            },
+            {
+              "selector": "#shot-5 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "一封明信片",
+              "fontPx": 27,
+              "time": 20.606,
+              "seconds": 1.499
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"爱是一条连接线\" renders at 27 px for 1.50 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "爱是一条连接线",
+          "selector": "#shot-6 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s6.html",
+          "bbox": {
+            "x": 139.63,
+            "y": 114,
+            "width": 217,
+            "height": 39
+          },
+          "time": 23.978,
+          "times": [
+            23.978
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.499,
+          "elements": [
+            {
+              "selector": "#shot-6 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "爱是一条连接线",
+              "fontPx": 27,
+              "time": 23.978,
+              "seconds": 1.499
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"把世界走遍\" renders at 27 px for 1.50 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "把世界走遍",
+          "selector": "#shot-7 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s7.html",
+          "bbox": {
+            "x": 84.2,
+            "y": 114,
+            "width": 155,
+            "height": 39
+          },
+          "time": 27.975,
+          "times": [
+            27.975
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.498,
+          "elements": [
+            {
+              "selector": "#shot-7 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "把世界走遍",
+              "fontPx": 27,
+              "time": 27.975,
+              "seconds": 1.498
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"〔歌词已移除〕\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "〔歌词已移除〕",
+          "selector": "#shot-8 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s8.html",
+          "bbox": {
+            "x": 0,
+            "y": 114,
+            "width": 175.52,
+            "height": 39
+          },
+          "time": 31.596,
+          "times": [
+            31.596
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.624,
+          "elements": [
+            {
+              "selector": "#shot-8 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "〔歌词已移除〕",
+              "fontPx": 27,
+              "time": 31.596,
+              "seconds": 1.624
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"夜晚也有光\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "夜晚也有光",
+          "selector": "#shot-9 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s9.html",
+          "bbox": {
+            "x": 122.85,
+            "y": 114,
+            "width": 155,
+            "height": 39
+          },
+          "time": 35.468,
+          "times": [
+            35.468
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.623,
+          "elements": [
+            {
+              "selector": "#shot-9 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "夜晚也有光",
+              "fontPx": 27,
+              "time": 35.468,
+              "seconds": 1.623
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"让想念飞到身边\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "让想念飞到身边",
+          "selector": "#shot-10 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s10.html",
+          "bbox": {
+            "x": 48.41,
+            "y": 114,
+            "width": 217,
+            "height": 39
+          },
+          "time": 38.965,
+          "times": [
+            38.965
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.623,
+          "elements": [
+            {
+              "selector": "#shot-10 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "让想念飞到身边",
+              "fontPx": 27,
+              "time": 38.965,
+              "seconds": 1.623
+            }
+          ]
+        },
+        {
+          "code": "text_below_floor",
+          "severity": "warning",
+          "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"晚安，晴天还在\" renders at 27 px for 1.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+          "text": "晚安，晴天还在",
+          "selector": "#shot-11 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s11.html",
+          "bbox": {
+            "x": 0,
+            "y": 114,
+            "width": 123.96,
+            "height": 39
+          },
+          "time": 42.836,
+          "times": [
+            42.836
+          ],
+          "fontPx": 27,
+          "floorPx": 28,
+          "seconds": 1.624,
+          "elements": [
+            {
+              "selector": "#shot-11 > div:nth-of-type(1) > svg:nth-of-type(1) > g:nth-of-type(2) > text:nth-of-type(1)",
+              "text": "晚安，晴天还在",
+              "fontPx": 27,
+              "time": 42.836,
+              "seconds": 1.624
+            }
+          ]
+        },
+        {
+          "code": "line_unread",
+          "severity": "warning",
+          "message": "The film's last line \"晚安，晴天还在。\" (4 words) is on screen 1.60 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+          "text": "晚安，晴天还在。",
+          "selector": "g.goodnight > text:nth-of-type(1)",
+          "dataAttributes": {},
+          "sourceFile": "compositions/s11.html",
+          "bbox": {
+            "x": 784.1,
+            "y": 83.14,
+            "width": 498.39,
+            "height": 90.39
+          },
+          "time": 44.233,
+          "words": 4,
+          "seconds": 1.604,
+          "floorSeconds": 2
+        }
+      ],
+      "enabled": true,
+      "step": 0.125,
+      "samples": 368
+    },
+    "hdr": {
+      "autoPromotion": null,
+      "inspection": "available"
+    },
+    "snapshots": {
+      "enabled": false,
+      "files": [],
+      "times": [],
+      "findingFiles": []
+    },
+    "saved": {
+      "id": "d8ba8fbf-580c-450f-8d5c-196948547bf5",
+      "revision": "8b477ad9-9965-4e59-95c5-3b14e8bd993c",
+      "report": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\sunshine-post\\source\\.hyperframes\\artifacts\\checks\\d8ba8fbf-580c-450f-8d5c-196948547bf5.json",
+      "attribution": "recorded-revision"
+    },
+    "_meta": {
+      "version": "0.8.199",
+      "latestVersion": "0.8.199",
+      "updateAvailable": false
+    }
+  }
+}

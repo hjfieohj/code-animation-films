@@ -1,0 +1,11 @@
+{
+  "project": "codex-life",
+  "archive": "https://github.com/hjfieohj/code-animation-films/releases/download/collection-2026-10-26/codex-life--editable-project.zip",
+  "files": [
+    {
+      "path": "source/assets/song.wav",
+      "bytes": 11519822,
+      "sha256": "778ec20e84b32d7677545319486d944d358089dec4c1a20d0c8988cb9e5d9213"
+    }
+  ]
+}

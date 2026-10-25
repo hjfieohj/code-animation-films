@@ -1,0 +1,91 @@
+{
+  "id": "18",
+  "speaker": "j",
+  "scene": "promise",
+  "text": "请一定把信送到。别让他以为，我背弃了约定。",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 5.136,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 2150410,
+      "text": "请"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3188330,
+      "duration": 3091250,
+      "text": "一定"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6414160,
+      "duration": 1478330,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7892500,
+      "duration": 2150410,
+      "text": "信"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10177500,
+      "duration": 4972910,
+      "text": "送到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21370830,
+      "duration": 2016250,
+      "text": "别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23387080,
+      "duration": 1747500,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25134580,
+      "duration": 1478330,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26747500,
+      "duration": 4838750,
+      "text": "以为"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34005410,
+      "duration": 1209580,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35349580,
+      "duration": 4166660,
+      "text": "背弃"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39516250,
+      "duration": 940830,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40591250,
+      "duration": 4570000,
+      "text": "约定"
+    }
+  ]
+}

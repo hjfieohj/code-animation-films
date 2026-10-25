@@ -1,0 +1,292 @@
+[
+  {
+    "id": "01",
+    "speaker": "n",
+    "scene": "city",
+    "text": "维罗纳，一座古老的城。蒙太古和凯普莱特，两家人世代为敌。仇恨久到，没人记得它从何而起。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "02",
+    "speaker": "n",
+    "scene": "ball",
+    "text": "一个夜晚，罗密欧闯进对手家的舞会。他本想躲过守卫，却在人群里，看见了朱丽叶。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "03",
+    "speaker": "r",
+    "scene": "romeo_ball",
+    "text": "我可以请你跳一支舞吗？",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "name": "罗密欧"
+  },
+  {
+    "id": "04",
+    "speaker": "j",
+    "scene": "juliet_ball",
+    "text": "你连我是谁都不知道。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "05",
+    "speaker": "r",
+    "scene": "hands",
+    "text": "那就先别告诉我。今晚，我只想认识你。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "name": "罗密欧"
+  },
+  {
+    "id": "06",
+    "speaker": "n",
+    "scene": "reveal",
+    "text": "音乐停了，他们才听见彼此的姓氏。刚刚握住的手，突然隔着两家的仇恨。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "07",
+    "speaker": "j",
+    "scene": "balcony",
+    "text": "罗密欧，为什么偏偏是你？名字真能决定，我们该爱谁吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "08",
+    "speaker": "r",
+    "scene": "courtyard",
+    "text": "如果名字让我们成为敌人，我愿意把它留在墙外。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "name": "罗密欧"
+  },
+  {
+    "id": "09",
+    "speaker": "j",
+    "scene": "juliet_moon",
+    "text": "别向月亮起誓，它每夜都在变。明天，你还会像今晚一样吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "10",
+    "speaker": "r",
+    "scene": "romeo_moon",
+    "text": "天亮以后，我会找到办法。我要娶你。不是在梦里。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "name": "罗密欧"
+  },
+  {
+    "id": "11",
+    "speaker": "n",
+    "scene": "chapel",
+    "text": "神父为他们主持了秘密婚礼。他盼着这场相爱，能让两家人的刀剑停下来。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "12",
+    "speaker": "f",
+    "scene": "vows",
+    "text": "愿你们记住今天。爱需要勇气，也需要耐心。",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "-12%",
+    "pitch": "-4Hz",
+    "name": "神父"
+  },
+  {
+    "id": "13",
+    "speaker": "n",
+    "scene": "duel",
+    "text": "可街头的争斗再次爆发。罗密欧失去朋友，也在悲愤中酿下另一场死亡。等待他的，是流放。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "14",
+    "speaker": "r",
+    "scene": "exile",
+    "text": "请告诉她，我还活着。只要她愿意等，我就会回来。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "name": "罗密欧"
+  },
+  {
+    "id": "15",
+    "speaker": "n",
+    "scene": "room",
+    "text": "朱丽叶却被逼着另嫁他人。所有人都替她安排明天，却没人问她，想和谁度过余生。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "16",
+    "speaker": "j",
+    "scene": "juliet_room",
+    "text": "你们说这是为我好。可如果连爱谁都不能决定，这还是我的人生吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "17",
+    "speaker": "f",
+    "scene": "study",
+    "text": "我会让你暂时沉睡，再派人送信。等你醒来，他会来接你。",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "-12%",
+    "pitch": "-4Hz",
+    "name": "神父"
+  },
+  {
+    "id": "18",
+    "speaker": "j",
+    "scene": "promise",
+    "text": "请一定把信送到。别让他以为，我背弃了约定。",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "19",
+    "speaker": "n",
+    "scene": "letter",
+    "text": "但那封信，被封锁的城门挡住了。先到罗密欧耳边的，只有一句：朱丽叶已经死了。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "20",
+    "speaker": "r",
+    "scene": "romeo_exile",
+    "text": "不。她答应过我，要一起等到天亮。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "name": "罗密欧"
+  },
+  {
+    "id": "21",
+    "speaker": "n",
+    "scene": "crypt",
+    "text": "他连夜赶回墓室，握住她的手。她看起来只是睡着了。可他不知道，自己只差再等一会儿。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "22",
+    "speaker": "r",
+    "scene": "romeo_crypt",
+    "text": "你的手，怎么还是温的？朱丽叶，醒一醒。看看我。",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "name": "罗密欧"
+  },
+  {
+    "id": "23",
+    "speaker": "n",
+    "scene": "crypt_dark",
+    "text": "他没等到那封信，也没等到她醒来的那一刻。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "24",
+    "speaker": "j",
+    "scene": "awake",
+    "text": "罗密欧？你怎么不说话？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "25",
+    "speaker": "j",
+    "scene": "juliet_crypt",
+    "text": "天快亮了。我们不是说好，要一起走吗？",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "26",
+    "speaker": "n",
+    "scene": "embrace",
+    "text": "当朱丽叶终于醒来，身边的人却再也不会回答。她把额头靠在他胸前，最后一次，叫了他的名字。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "27",
+    "speaker": "j",
+    "scene": "last",
+    "text": "罗密欧……",
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "-7%",
+    "pitch": "-1Hz",
+    "name": "朱丽叶"
+  },
+  {
+    "id": "28",
+    "speaker": "n",
+    "scene": "dawn",
+    "text": "直到两个人的声音都消失，两家人才终于放下仇恨。可是这一次，和解来得太迟。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  },
+  {
+    "id": "29",
+    "speaker": "n",
+    "scene": "empty",
+    "text": "维罗纳迎来了清晨。他们约定的明天，却永远留在了昨夜。",
+    "voice": "zh-CN-YunyangNeural",
+    "rate": "-2%",
+    "pitch": "-3Hz",
+    "name": "旁白"
+  }
+]

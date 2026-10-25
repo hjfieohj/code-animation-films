@@ -1,0 +1,157 @@
+{
+  "id": "13",
+  "speaker": "n",
+  "scene": "duel",
+  "text": "可街头的争斗再次爆发。罗密欧失去朋友，也在悲愤中酿下另一场死亡。等待他的，是流放。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 8.88,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 2423330,
+      "text": "可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3561250,
+      "duration": 2933750,
+      "text": "街头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6495000,
+      "duration": 892910,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7515410,
+      "duration": 3826660,
+      "text": "争斗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11597080,
+      "duration": 3699160,
+      "text": "再次"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15423330,
+      "duration": 4336660,
+      "text": "爆发"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25637910,
+      "duration": 4847080,
+      "text": "罗密欧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30740000,
+      "duration": 2550830,
+      "text": "失去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33418330,
+      "duration": 3826660,
+      "text": "朋友"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38520410,
+      "duration": 1658330,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40178750,
+      "duration": 1785830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42091660,
+      "duration": 3443750,
+      "text": "悲愤"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45535830,
+      "duration": 2295830,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48597080,
+      "duration": 2295830,
+      "text": "酿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50892910,
+      "duration": 2295830,
+      "text": "下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53443750,
+      "duration": 1913330,
+      "text": "另"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55357080,
+      "duration": 892910,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56250000,
+      "duration": 1658330,
+      "text": "场"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58035830,
+      "duration": 4081660,
+      "text": "死亡"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67857080,
+      "duration": 3954160,
+      "text": "等待"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71938750,
+      "duration": 1913330,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73852080,
+      "duration": 1658330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76402910,
+      "duration": 2040830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78571250,
+      "duration": 4336660,
+      "text": "流放"
+    }
+  ]
+}

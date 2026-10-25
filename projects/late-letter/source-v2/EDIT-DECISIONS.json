@@ -1,0 +1,286 @@
+[
+  {
+    "id": "01",
+    "scene": "city",
+    "start": 0,
+    "end": 12.931999999999999,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "02",
+    "scene": "ball",
+    "start": 12.931999999999999,
+    "end": 21.924,
+    "inserts": [
+      {
+        "name": "glance",
+        "start": 5.2,
+        "end": 8.992
+      }
+    ],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "03",
+    "scene": "romeo_ball",
+    "start": 21.924,
+    "end": 25.488000000000003,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "04",
+    "scene": "juliet_ball",
+    "start": 25.488000000000003,
+    "end": 28.740000000000006,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "05",
+    "scene": "hands",
+    "start": 28.740000000000006,
+    "end": 34.39200000000001,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "06",
+    "scene": "reveal",
+    "start": 34.39200000000001,
+    "end": 43.12800000000001,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "07",
+    "scene": "balcony",
+    "start": 43.12800000000001,
+    "end": 50.34,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "08",
+    "scene": "courtyard",
+    "start": 50.34,
+    "end": 55.824000000000005,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "09",
+    "scene": "juliet_moon",
+    "start": 55.824000000000005,
+    "end": 63.396,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "10",
+    "scene": "romeo_moon",
+    "start": 63.396,
+    "end": 70.392,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "11",
+    "scene": "chapel",
+    "start": 70.392,
+    "end": 78.32799999999999,
+    "inserts": [
+      {
+        "name": "rings",
+        "start": 4.6,
+        "end": 7.6
+      }
+    ],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "12",
+    "scene": "vows",
+    "start": 78.32799999999999,
+    "end": 85.25199999999998,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "13",
+    "scene": "duel",
+    "start": 85.25199999999998,
+    "end": 95.13199999999998,
+    "inserts": [
+      {
+        "name": "blade",
+        "start": 2.9,
+        "end": 4.3
+      },
+      {
+        "name": "fall",
+        "start": 7.0,
+        "end": 9.879999999999995
+      }
+    ],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "14",
+    "scene": "exile",
+    "start": 95.13199999999998,
+    "end": 102.54399999999998,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "15",
+    "scene": "room",
+    "start": 102.54399999999998,
+    "end": 111.36799999999998,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "16",
+    "scene": "juliet_room",
+    "start": 111.36799999999998,
+    "end": 119.37199999999997,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "17",
+    "scene": "study",
+    "start": 119.37199999999997,
+    "end": 127.56799999999997,
+    "inserts": [
+      {
+        "name": "plan",
+        "start": 4.7,
+        "end": 8.195999999999998
+      }
+    ],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "18",
+    "scene": "promise",
+    "start": 127.56799999999997,
+    "end": 133.60399999999996,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "19",
+    "scene": "letter",
+    "start": 133.60399999999996,
+    "end": 143.08399999999997,
+    "inserts": [
+      {
+        "name": "lock",
+        "start": 2.0,
+        "end": 3.55
+      },
+      {
+        "name": "lost",
+        "start": 4.1,
+        "end": 9.480000000000018
+      }
+    ],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "20",
+    "scene": "romeo_exile",
+    "start": 143.08399999999997,
+    "end": 148.784,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "21",
+    "scene": "crypt",
+    "start": 148.784,
+    "end": 158.39999999999998,
+    "inserts": [
+      {
+        "name": "warm",
+        "start": 5.4,
+        "end": 8.55
+      }
+    ],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "22",
+    "scene": "romeo_crypt",
+    "start": 158.39999999999998,
+    "end": 166.26,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "23",
+    "scene": "crypt_dark",
+    "start": 166.26,
+    "end": 172.092,
+    "inserts": [
+      {
+        "name": "vial",
+        "start": 1.6,
+        "end": 5.832000000000022
+      }
+    ],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "24",
+    "scene": "awake",
+    "start": 172.092,
+    "end": 176.20800000000003,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "25",
+    "scene": "juliet_crypt",
+    "start": 176.20800000000003,
+    "end": 181.78800000000004,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "26",
+    "scene": "embrace",
+    "start": 181.78800000000004,
+    "end": 191.62000000000003,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "27",
+    "scene": "last",
+    "start": 191.62000000000003,
+    "end": 194.76000000000005,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "28",
+    "scene": "dawn",
+    "start": 194.76000000000005,
+    "end": 204.45600000000005,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  },
+  {
+    "id": "29",
+    "scene": "empty",
+    "start": 204.45600000000005,
+    "end": 211.99200000000005,
+    "inserts": [],
+    "rule": "viewport-change + multi-phase-camera; articulated local SVG joint poses"
+  }
+]

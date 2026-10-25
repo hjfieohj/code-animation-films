@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "slug": "send-sunshine",
+  "seconds": 30.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "audio": false,
+  "bytes": 14532916,
+  "sha256": "458ec69979f72730257b9f546a10156fe63b611f4efc13d6a89e686ba15e89cd",
+  "operation": "Original has no lyric overlay. Removed audio only; video packet SHA-256 exactly matches original. Public source check and mounted snapshots retained separately."
+}

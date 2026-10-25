@@ -1,0 +1,12 @@
+Original package pins were retained in the original local project. This public rendering copy uses HyperFrames 0.8.199 after validation.
+{
+  "name": "memory-quest",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.185 preview",
+    "check": "npx --yes hyperframes@0.8.185 check",
+    "render": "npx --yes hyperframes@0.8.185 render",
+    "publish": "npx --yes hyperframes@0.8.185 publish"
+  }
+}

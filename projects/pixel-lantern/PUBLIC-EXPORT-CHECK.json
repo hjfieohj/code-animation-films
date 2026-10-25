@@ -1,0 +1,118 @@
+{
+  "pass": true,
+  "slug": "pixel-lantern",
+  "seconds": 17.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "audio": false,
+  "bytes": 6954565,
+  "sha256": "039715b3ca50addcea64ca8e8110c91206274ce133cb209d3c4e980b811d4e8e",
+  "seconds_spent": 97.9,
+  "check_scope": "Full-project static lint; startup runtime check at 0.25-0.75s; each visual sub-scene midpoint snapshot (or three continuous scene keyframes); complete encoded decode, duration/resolution/no-audio verification. Original project checks were completed during original delivery.",
+  "snapshot_times": [
+    2.89,
+    8.33,
+    13.770000000000001
+  ],
+  "check": {
+    "ok": true,
+    "strict": false,
+    "browserSkipped": false,
+    "lint": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "filesScanned": 1
+    },
+    "runtime": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": []
+    },
+    "layout": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "duration": 17,
+      "samples": [
+        0.6
+      ],
+      "transitionSamples": [],
+      "transitionSamplesDropped": 0,
+      "tolerance": 2,
+      "totalIssueCount": 0,
+      "truncated": false
+    },
+    "motion": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "samples": 0
+    },
+    "contrast": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "samples": [
+        0.6
+      ],
+      "checked": 1,
+      "passed": 1
+    },
+    "craft": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "step": 0,
+      "samples": 0
+    },
+    "hdr": {
+      "autoPromotion": null,
+      "inspection": "available"
+    },
+    "snapshots": {
+      "enabled": false,
+      "files": [],
+      "times": [],
+      "findingFiles": []
+    },
+    "scope": {
+      "range": [
+        0.25,
+        0.75
+      ],
+      "hiddenFindings": 0,
+      "notes": [
+        "Static lint and unscoped runtime failures remain project-wide.",
+        "Whole-timeline motion assertions, frozen-sweep detection and craft warnings are skipped for range checks."
+      ]
+    },
+    "saved": {
+      "id": "6015dca7-b8e9-4d73-a0c5-7adf9c8502aa",
+      "revision": "95fb0a49-f9d8-40f9-a4cb-497460dec1fa",
+      "report": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\pixel-lantern\\source\\.hyperframes\\artifacts\\checks\\6015dca7-b8e9-4d73-a0c5-7adf9c8502aa.json",
+      "attribution": "recorded-revision"
+    },
+    "_meta": {
+      "version": "0.8.199",
+      "latestVersion": "0.8.199",
+      "updateAvailable": false
+    }
+  }
+}

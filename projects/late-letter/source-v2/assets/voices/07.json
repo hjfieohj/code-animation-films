@@ -1,0 +1,97 @@
+{
+  "id": "07",
+  "speaker": "j",
+  "scene": "balcony",
+  "text": "罗密欧，为什么偏偏是你？名字真能决定，我们该爱谁吗？",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 6.312,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 7123750,
+      "text": "罗密欧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11387080,
+      "duration": 4166660,
+      "text": "为什么"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15822500,
+      "duration": 3763330,
+      "text": "偏偏"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19720410,
+      "duration": 1747500,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21467910,
+      "duration": 3225830,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30779580,
+      "duration": 3494580,
+      "text": "名字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34542910,
+      "duration": 2016250,
+      "text": "真"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36559160,
+      "duration": 1747500,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38440830,
+      "duration": 4704160,
+      "text": "决定"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46102080,
+      "duration": 2150410,
+      "text": "我们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48387080,
+      "duration": 1612910,
+      "text": "该"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50000000,
+      "duration": 1612910,
+      "text": "爱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51747500,
+      "duration": 2822500,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54570000,
+      "duration": 2553750,
+      "text": "吗"
+    }
+  ]
+}

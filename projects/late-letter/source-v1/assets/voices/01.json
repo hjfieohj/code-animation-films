@@ -1,0 +1,121 @@
+{
+  "id": "01",
+  "speaker": "n",
+  "scene": "city",
+  "text": "维罗纳，一座古老的城。蒙太古和凯普莱特，两家人世代为敌。仇恨久到，没人记得它从何而起。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 9.432,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 6505000,
+      "text": "维罗纳"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8280410,
+      "duration": 1530410,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9811250,
+      "duration": 2423330,
+      "text": "座"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12490000,
+      "duration": 3316250,
+      "text": "古老"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15806250,
+      "duration": 892910,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16699160,
+      "duration": 3443750,
+      "text": "城"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25892910,
+      "duration": 2550830,
+      "text": "蒙"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28443750,
+      "duration": 4847080,
+      "text": "太古和"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33418330,
+      "duration": 7142910,
+      "text": "凯普莱特"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42219580,
+      "duration": 4209160,
+      "text": "两家"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46556250,
+      "duration": 5357080,
+      "text": "人世代"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52040830,
+      "duration": 4336660,
+      "text": "为敌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62245000,
+      "duration": 7780410,
+      "text": "仇恨久到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71556250,
+      "duration": 2295830,
+      "text": "没"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73852080,
+      "duration": 1658330,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75637910,
+      "duration": 2295830,
+      "text": "记得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77933750,
+      "duration": 2168330,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80229580,
+      "duration": 8290830,
+      "text": "从何而起"
+    }
+  ]
+}

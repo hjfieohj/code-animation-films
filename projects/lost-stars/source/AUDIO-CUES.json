@@ -1,0 +1,32 @@
+[
+  {
+    "t": 1.74,
+    "file": "pop.mp3",
+    "gain": 0.11
+  },
+  {
+    "t": 4.53,
+    "file": "whoosh-short.mp3",
+    "gain": 0.07
+  },
+  {
+    "t": 7.78,
+    "file": "pop.mp3",
+    "gain": 0.09
+  },
+  {
+    "t": 17.1,
+    "file": "whoosh-short.mp3",
+    "gain": 0.06
+  },
+  {
+    "t": 22.25,
+    "file": "whoosh-short.mp3",
+    "gain": 0.07
+  },
+  {
+    "t": 24.1,
+    "file": "chime.mp3",
+    "gain": 0.12
+  }
+]

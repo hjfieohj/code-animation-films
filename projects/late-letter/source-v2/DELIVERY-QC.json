@@ -1,0 +1,18 @@
+{
+  "title": "迟到的信 · 精修重制版",
+  "duration": 215.416667,
+  "target_duration": 215.392,
+  "narrative_scenes": 29,
+  "detail_inserts": 9,
+  "caption_cues": 101,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "mix_correlation": 0.9996721232770688,
+  "full_decode": "pass",
+  "video_bytes": 110367480,
+  "visual_review": "38 actual encoded-video frames reviewed; no obvious missing elements, misalignment or caption obstruction",
+  "zip_integrity": "pass"
+}

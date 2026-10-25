@@ -1,0 +1,41 @@
+{
+  "method": "encoded 15fps draft adjacent RGB frames, central subject region; independent of DOM signature",
+  "frames": 450,
+  "windows": [
+    {
+      "start": 3.875,
+      "end": 7.375,
+      "minimum_adjacent_frame_delta": 1.9876640419947507,
+      "median_delta": 2.6554352580927385,
+      "pass": true
+    },
+    {
+      "start": 7.5,
+      "end": 11.25,
+      "minimum_adjacent_frame_delta": 2.9775153105861767,
+      "median_delta": 4.039796587926509,
+      "pass": true
+    },
+    {
+      "start": 11.375,
+      "end": 14.875,
+      "minimum_adjacent_frame_delta": 2.63497375328084,
+      "median_delta": 6.378521434820647,
+      "pass": true
+    },
+    {
+      "start": 15,
+      "end": 18.75,
+      "minimum_adjacent_frame_delta": 1.9721675415573052,
+      "median_delta": 2.822823709536308,
+      "pass": true
+    },
+    {
+      "start": 18.875,
+      "end": 22.375,
+      "minimum_adjacent_frame_delta": 3.1528652668416446,
+      "median_delta": 6.162407042869642,
+      "pass": true
+    }
+  ]
+}

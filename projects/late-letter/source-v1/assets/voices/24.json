@@ -1,0 +1,43 @@
+{
+  "id": "24",
+  "speaker": "j",
+  "scene": "awake",
+  "text": "罗密欧？你怎么不说话？",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 3.216,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 7257910,
+      "text": "罗密欧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14516250,
+      "duration": 1747500,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16397910,
+      "duration": 2419160,
+      "text": "怎么"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18951660,
+      "duration": 1209580,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20161250,
+      "duration": 5914160,
+      "text": "说话"
+    }
+  ]
+}

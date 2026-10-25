@@ -1,0 +1,15 @@
+node_modules/
+.hyperframes/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.mp4
+*.webm
+*.zip
+local-renders/

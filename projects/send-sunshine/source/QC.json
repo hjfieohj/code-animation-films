@@ -1,0 +1,60 @@
+{
+  "video": "把晴天寄给你-SVG音乐短片.mp4",
+  "video_sha256": "4d3369bd397720043dab17241fe779c5350e112bad6e337e0df1b73a084541be",
+  "size_bytes": 15294183,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 30.0,
+  "stereo": true,
+  "full_decode": "pass",
+  "vocal_audio_correlation": 0.997301,
+  "motion_per_scene": [
+    {
+      "scene": 0,
+      "changed_pixel_fraction": 0.0917
+    },
+    {
+      "scene": 1,
+      "changed_pixel_fraction": 0.4962
+    },
+    {
+      "scene": 2,
+      "changed_pixel_fraction": 0.2952
+    },
+    {
+      "scene": 3,
+      "changed_pixel_fraction": 0.1434
+    },
+    {
+      "scene": 4,
+      "changed_pixel_fraction": 0.6234
+    },
+    {
+      "scene": 5,
+      "changed_pixel_fraction": 0.4396
+    },
+    {
+      "scene": 6,
+      "changed_pixel_fraction": 0.1443
+    },
+    {
+      "scene": 7,
+      "changed_pixel_fraction": 0.1588
+    },
+    {
+      "scene": 8,
+      "changed_pixel_fraction": 0.091
+    }
+  ],
+  "framework_checks": [
+    true,
+    true,
+    true
+  ],
+  "visual_review": "pass: 9 actual MP4 midpoint frames and cycling detail inspected",
+  "decoded_frames": 900,
+  "black_frames": 0,
+  "standalone_svg_parse": "9/9 pass",
+  "audio_export_gain_db": -5
+}

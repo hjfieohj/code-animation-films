@@ -1,0 +1,9 @@
+{
+  "source_start": 33.2,
+  "cut_seconds": 31,
+  "duration": 32,
+  "vocal": "original human singer Richard Lin",
+  "caption_alignment": "local faster-whisper small/int8 word timestamps + official lyrics corrections",
+  "mix": "I=-14 TP=-1.5 LUFS target; quiet locally synthesized contacts",
+  "paid_api_calls": 0
+}

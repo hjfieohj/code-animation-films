@@ -1,0 +1,76 @@
+{
+  "video": "日不落-晴天投递局.mp4",
+  "sha256": "60bf26fd789717b1629561e6c3b3693a90ae8ff297912e67ede480a34edab6eb",
+  "bytes": 27430494,
+  "duration": 45.833333,
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "stereo": true,
+  "audio_reference_correlation": 0.998136,
+  "decoded_frames": 1375,
+  "full_decode": "pass",
+  "black_frames": 0,
+  "svg_scenes": 12,
+  "all_framework_checks": true,
+  "deterministic_seek": "pass",
+  "motion_per_scene": [
+    {
+      "scene": 0,
+      "changed_fraction": 0.4676
+    },
+    {
+      "scene": 1,
+      "changed_fraction": 0.367
+    },
+    {
+      "scene": 2,
+      "changed_fraction": 0.3051
+    },
+    {
+      "scene": 3,
+      "changed_fraction": 0.299
+    },
+    {
+      "scene": 4,
+      "changed_fraction": 0.5859
+    },
+    {
+      "scene": 5,
+      "changed_fraction": 0.4743
+    },
+    {
+      "scene": 6,
+      "changed_fraction": 0.1751
+    },
+    {
+      "scene": 7,
+      "changed_fraction": 0.3689
+    },
+    {
+      "scene": 8,
+      "changed_fraction": 0.9591
+    },
+    {
+      "scene": 9,
+      "changed_fraction": 0.3497
+    },
+    {
+      "scene": 10,
+      "changed_fraction": 0.2982
+    },
+    {
+      "scene": 11,
+      "changed_fraction": 0.2283
+    }
+  ],
+  "visual_review": "pass: all 12 scene samples inspected; final revised nine-world montage and corrected lyric inspected in final MP4",
+  "mono_downmix_peak": 1.05726,
+  "stereo_peaks": [
+    0.8200119137763977,
+    0.8089963793754578
+  ],
+  "clipped_stereo_samples": 0
+}

@@ -1,0 +1,75 @@
+{
+  "title": "小鸭的三千块奇遇",
+  "duration": 32.417938,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "s0",
+      "name": "薪水漂流记",
+      "start": 0,
+      "end": 4.45,
+      "duration": 4.45,
+      "motion_tweens": 34
+    },
+    {
+      "id": "s1",
+      "name": "周日飞走了",
+      "start": 4.45,
+      "end": 8.34,
+      "duration": 3.8899999999999997,
+      "motion_tweens": 45
+    },
+    {
+      "id": "s2",
+      "name": "靠山也搬家",
+      "start": 8.34,
+      "end": 12.1,
+      "duration": 3.76,
+      "motion_tweens": 31
+    },
+    {
+      "id": "s3",
+      "name": "小人蹦出来",
+      "start": 12.1,
+      "end": 15.27,
+      "duration": 3.17,
+      "motion_tweens": 57
+    },
+    {
+      "id": "s4",
+      "name": "我的小积蓄",
+      "start": 15.27,
+      "end": 19.33,
+      "duration": 4.059999999999999,
+      "motion_tweens": 19
+    },
+    {
+      "id": "s5",
+      "name": "对象坐船走",
+      "start": 19.33,
+      "end": 23.12,
+      "duration": 3.7900000000000027,
+      "motion_tweens": 14
+    },
+    {
+      "id": "s6",
+      "name": "抱着梨下班",
+      "start": 23.12,
+      "end": 26.75,
+      "duration": 3.629999999999999,
+      "motion_tweens": 29
+    },
+    {
+      "id": "s7",
+      "name": "三千也发光",
+      "start": 26.75,
+      "end": 32.417938,
+      "duration": 5.6679379999999995,
+      "motion_tweens": 109
+    }
+  ],
+  "captions": [],
+  "source_music_id": "7698553234708777764"
+}

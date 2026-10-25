@@ -1,0 +1,20 @@
+{
+  "type": "original local procedural electronic score",
+  "bpm": 128,
+  "duration": 30,
+  "source": "build_audio.py",
+  "seed": 261026,
+  "paid_api_calls": 0,
+  "vocals": false,
+  "same_timeline": "timeline.json",
+  "silences": [
+    [
+      18.515625,
+      18.75
+    ],
+    [
+      22.265625,
+      22.5
+    ]
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "10",
+  "speaker": "r",
+  "scene": "romeo_moon",
+  "text": "天亮以后，我会找到办法。我要娶你。不是在梦里。",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-5%",
+  "pitch": "+0Hz",
+  "name": "罗密欧",
+  "duration": 6.096,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1026250,
+      "duration": 3421250,
+      "text": "天亮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4578750,
+      "duration": 5131660,
+      "text": "以后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12605410,
+      "duration": 1184160,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13789580,
+      "duration": 1052500,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14973750,
+      "duration": 2105410,
+      "text": "找到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17210410,
+      "duration": 4210410,
+      "text": "办法"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27500000,
+      "duration": 2105410,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29605410,
+      "duration": 1052500,
+      "text": "要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30789580,
+      "duration": 2631660,
+      "text": "娶"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33421250,
+      "duration": 2763330,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42105410,
+      "duration": 3289580,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45526250,
+      "duration": 1315830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46842080,
+      "duration": 2236660,
+      "text": "梦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49078750,
+      "duration": 2631660,
+      "text": "里"
+    }
+  ]
+}

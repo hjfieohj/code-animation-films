@@ -1,0 +1,54 @@
+{
+  "source": "https://www.joshwoodward.com/song/Swansong",
+  "notes": "Artist lyrics checked against recording. Chinese lines are translations. Outro has no invented dialogue.",
+  "lines": [
+    {
+      "start": 0.85,
+      "end": 2.98,
+      "en": "Hey hey, I'm ok",
+      "zh": "嘿，嘿，我很好。"
+    },
+    {
+      "start": 3.02,
+      "end": 5.32,
+      "en": "I don't need this anyway",
+      "zh": "反正，我也不需要这一切。"
+    },
+    {
+      "start": 5.34,
+      "end": 7.78,
+      "en": "I'm fine",
+      "zh": "我没事。"
+    },
+    {
+      "start": 7.9,
+      "end": 11.65,
+      "en": "What's yours and mine",
+      "zh": "属于你和我的那些。"
+    },
+    {
+      "start": 11.8,
+      "end": 13.82,
+      "en": "Oh oh",
+      "zh": "哦，哦……"
+    },
+    {
+      "start": 13.9,
+      "end": 14.76,
+      "en": "I don't know",
+      "zh": "我不知道——"
+    },
+    {
+      "start": 14.76,
+      "end": 20.55,
+      "en": "What I was ever hoping I would find",
+      "zh": "自己究竟曾期待找到什么。"
+    },
+    {
+      "start": 20.78,
+      "end": 27.2,
+      "en": "But it's time for me to leave this all behind",
+      "zh": "但现在，我该把这一切留在身后。"
+    }
+  ]
+}

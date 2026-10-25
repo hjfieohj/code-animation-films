@@ -1,0 +1,19 @@
+{
+  "id": "27",
+  "speaker": "j",
+  "scene": "last",
+  "text": "罗密欧……",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 1.44,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 7257910,
+      "text": "罗密欧"
+    }
+  ]
+}

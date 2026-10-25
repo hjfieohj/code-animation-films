@@ -1,0 +1,92 @@
+{
+  "video": "把回忆拼好给你-回忆存档.mp4",
+  "sha256": "b290cf73a45810a9ab0d9d56f95eb2ab7258e7aaff306cb9755183056dc39a9e",
+  "bytes": 33481951,
+  "duration": 56.933333,
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "stereo": true,
+  "audio_reference_correlation": 0.999602,
+  "decoded_frames": 1708,
+  "full_decode": "pass",
+  "black_frames": 0,
+  "svg_scenes": 16,
+  "all_framework_checks": true,
+  "deterministic_seek": "pass",
+  "motion_per_scene": [
+    {
+      "scene": 0,
+      "changed_fraction": 0.3964
+    },
+    {
+      "scene": 1,
+      "changed_fraction": 0.4591
+    },
+    {
+      "scene": 2,
+      "changed_fraction": 0.8568
+    },
+    {
+      "scene": 3,
+      "changed_fraction": 0.1939
+    },
+    {
+      "scene": 4,
+      "changed_fraction": 0.4166
+    },
+    {
+      "scene": 5,
+      "changed_fraction": 0.3058
+    },
+    {
+      "scene": 6,
+      "changed_fraction": 0.8776
+    },
+    {
+      "scene": 7,
+      "changed_fraction": 0.4335
+    },
+    {
+      "scene": 8,
+      "changed_fraction": 0.2515
+    },
+    {
+      "scene": 9,
+      "changed_fraction": 0.1368
+    },
+    {
+      "scene": 10,
+      "changed_fraction": 0.2728
+    },
+    {
+      "scene": 11,
+      "changed_fraction": 0.2987
+    },
+    {
+      "scene": 12,
+      "changed_fraction": 0.2353
+    },
+    {
+      "scene": 13,
+      "changed_fraction": 0.2217
+    },
+    {
+      "scene": 14,
+      "changed_fraction": 0.3647
+    },
+    {
+      "scene": 15,
+      "changed_fraction": 0.5253
+    }
+  ],
+  "visual_review": "pass: all 16 actual MP4 midpoint frames inspected; scene variety, shade clearing, fireworks, split day/night, memory album, self-care and caption placement checked",
+  "mono_downmix_peak": 1.16065,
+  "stereo_peaks": [
+    0.8502860069274902,
+    0.8500097990036011
+  ],
+  "clipped_stereo_samples": 0
+}

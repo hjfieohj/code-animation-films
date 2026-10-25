@@ -1,0 +1,13 @@
+Music credit / 音乐署名
+
+Song: Swansong
+Written, performed and produced by Josh Woodward.
+Artist: https://www.joshwoodward.com/
+Song page: https://www.joshwoodward.com/song/Swansong
+Recording source: https://commons.wikimedia.org/wiki/File:Josh_Woodward_-_Breadcrumbs_-_01_-_Swansong.ogg
+License for this recording: Creative Commons Attribution 3.0 United States
+License URL: https://creativecommons.org/licenses/by/3.0/us/
+
+Changes: an excerpt was selected from 210.2 seconds in the source, slowed from 85 to 80 BPM in half-time with pitch preserved, level-normalized and given a short fade-in/fade-out to fit this 48-second original animation. This is the artist's existing English vocal recording, not an AI singer or an original song commissioned for this film. No endorsement is implied.
+
+使用说明：片尾已加入歌名、作者和许可信息。发布或分享视频时请保留这些署名，并在介绍中保留歌名、作者官网与许可链接。

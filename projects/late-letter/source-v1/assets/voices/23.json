@@ -1,0 +1,97 @@
+{
+  "id": "23",
+  "speaker": "n",
+  "scene": "crypt_dark",
+  "text": "他没等到那封信，也没等到她醒来的那一刻。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 4.032,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 2040830,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3050830,
+      "duration": 1530410,
+      "text": "没"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4709160,
+      "duration": 2678750,
+      "text": "等到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7515410,
+      "duration": 1275410,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8790830,
+      "duration": 1530410,
+      "text": "封"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10321250,
+      "duration": 2550830,
+      "text": "信"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14530410,
+      "duration": 1913330,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16571250,
+      "duration": 1913330,
+      "text": "没"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18484580,
+      "duration": 3571250,
+      "text": "等到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22311250,
+      "duration": 1785830,
+      "text": "她"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24097080,
+      "duration": 4719160,
+      "text": "醒来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28816250,
+      "duration": 765410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29709160,
+      "duration": 1275410,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30984580,
+      "duration": 3571250,
+      "text": "一刻"
+    }
+  ]
+}

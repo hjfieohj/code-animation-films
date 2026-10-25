@@ -1,0 +1,133 @@
+{
+  "id": "06",
+  "speaker": "n",
+  "scene": "reveal",
+  "text": "音乐停了，他们才听见彼此的姓氏。刚刚握住的手，突然隔着两家的仇恨。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 6.936,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 3316250,
+      "text": "音乐"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4454160,
+      "duration": 2550830,
+      "text": "停"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7005000,
+      "duration": 1530410,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9938750,
+      "duration": 2678750,
+      "text": "他们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12745000,
+      "duration": 1785410,
+      "text": "才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14530410,
+      "duration": 4081660,
+      "text": "听见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18867500,
+      "duration": 3188750,
+      "text": "彼此"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22056250,
+      "duration": 892910,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23076660,
+      "duration": 4209160,
+      "text": "姓氏"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33035830,
+      "duration": 4336660,
+      "text": "刚刚"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37500000,
+      "duration": 2423330,
+      "text": "握住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39923330,
+      "duration": 1020410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40943750,
+      "duration": 3826660,
+      "text": "手"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46173330,
+      "duration": 4464160,
+      "text": "突然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50765410,
+      "duration": 1913330,
+      "text": "隔"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52678750,
+      "duration": 1147910,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54081660,
+      "duration": 2550830,
+      "text": "两"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56632500,
+      "duration": 1530410,
+      "text": "家"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58163330,
+      "duration": 765410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59056250,
+      "duration": 4464160,
+      "text": "仇恨"
+    }
+  ]
+}

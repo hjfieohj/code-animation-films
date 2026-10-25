@@ -1,0 +1,10 @@
+{
+  "name": "phase-shift-20261026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.199 preview",
+    "check": "npx --yes hyperframes@0.8.199 check",
+    "render": "npx --yes hyperframes@0.8.199 render --fps 30 --quality delivery --crf 20 --workers 1"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "19",
+  "speaker": "n",
+  "scene": "letter",
+  "text": "但那封信，被封锁的城门挡住了。先到罗密欧耳边的，只有一句：朱丽叶已经死了。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 7.68,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 2040830,
+      "text": "但"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3178750,
+      "duration": 1530410,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4709160,
+      "duration": 2040830,
+      "text": "封"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6750000,
+      "duration": 2678750,
+      "text": "信"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10831660,
+      "duration": 2423330,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13382500,
+      "duration": 3316250,
+      "text": "封锁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16699160,
+      "duration": 892910,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17719580,
+      "duration": 4081660,
+      "text": "城门"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22056250,
+      "duration": 4209160,
+      "text": "挡住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26265410,
+      "duration": 1402910,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33418330,
+      "duration": 2423330,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35841660,
+      "duration": 1913330,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38010000,
+      "duration": 4209160,
+      "text": "罗密欧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42347080,
+      "duration": 3571250,
+      "text": "耳边"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45918330,
+      "duration": 1658330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49234580,
+      "duration": 2806250,
+      "text": "只有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52168330,
+      "duration": 2168330,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54336660,
+      "duration": 2550830,
+      "text": "句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57780410,
+      "duration": 5484580,
+      "text": "朱丽叶"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63520410,
+      "duration": 7270410,
+      "text": "已经死了"
+    }
+  ]
+}

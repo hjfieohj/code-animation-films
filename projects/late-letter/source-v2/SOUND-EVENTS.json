@@ -1,0 +1,218 @@
+[
+  {
+    "time": 1.6,
+    "duration": 0,
+    "kind": "foley",
+    "label": "远处钟声"
+  },
+  {
+    "time": 12.932,
+    "duration": 0,
+    "kind": "music",
+    "label": "舞会三拍开始"
+  },
+  {
+    "time": 14.42,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 15.55,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 17.86,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 20.19,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 23.64,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 27.1,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 30.56,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 32.88,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 34.392,
+    "duration": 0,
+    "kind": "music",
+    "label": "舞曲撤下，姓氏揭晓留白"
+  },
+  {
+    "time": 70.55,
+    "duration": 0,
+    "kind": "foley",
+    "label": "远处钟声"
+  },
+  {
+    "time": 75.15,
+    "duration": 0,
+    "kind": "foley",
+    "label": "远处钟声"
+  },
+  {
+    "time": 85.252,
+    "duration": 0,
+    "kind": "music",
+    "label": "决斗短脉冲开始"
+  },
+  {
+    "time": 86.7,
+    "duration": 0,
+    "kind": "foley",
+    "label": "刀剑相接"
+  },
+  {
+    "time": 88.55,
+    "duration": 0,
+    "kind": "foley",
+    "label": "刀剑相接"
+  },
+  {
+    "time": 90.42,
+    "duration": 0,
+    "kind": "foley",
+    "label": "刀剑相接"
+  },
+  {
+    "time": 95.35,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 96.12,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 96.92,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 97.78,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 133.604,
+    "duration": 9.546,
+    "kind": "ambience",
+    "label": "城门外雨声"
+  },
+  {
+    "time": 135.45,
+    "duration": 0,
+    "kind": "foley",
+    "label": "木门敲击"
+  },
+  {
+    "time": 135.72,
+    "duration": 0,
+    "kind": "foley",
+    "label": "木门敲击"
+  },
+  {
+    "time": 136.08,
+    "duration": 0,
+    "kind": "foley",
+    "label": "木门敲击"
+  },
+  {
+    "time": 136.78,
+    "duration": 0,
+    "kind": "foley",
+    "label": "城门门闩/锁响"
+  },
+  {
+    "time": 138.25,
+    "duration": 0,
+    "kind": "foley",
+    "label": "信纸被风掀动"
+  },
+  {
+    "time": 148.98,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 149.6,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 150.26,
+    "duration": 0,
+    "kind": "foley",
+    "label": "石路脚步"
+  },
+  {
+    "time": 169.42,
+    "duration": 0,
+    "kind": "foley",
+    "label": "小瓶轻触石面"
+  },
+  {
+    "time": 169.83,
+    "duration": 0,
+    "kind": "foley",
+    "label": "小瓶轻触石面"
+  },
+  {
+    "time": 170.12,
+    "duration": 0,
+    "kind": "foley",
+    "label": "小瓶轻触石面"
+  },
+  {
+    "time": 172.092,
+    "duration": 4.116,
+    "kind": "music",
+    "label": "朱丽叶醒来：音乐近乎撤空"
+  },
+  {
+    "time": 191.62,
+    "duration": 3.14,
+    "kind": "music",
+    "label": "最后呼唤：配乐完全静默"
+  },
+  {
+    "time": 195.1,
+    "duration": 0,
+    "kind": "foley",
+    "label": "远处钟声"
+  }
+]

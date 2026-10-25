@@ -1,0 +1,64 @@
+{
+  "title": "把回忆拼成路",
+  "pass": true,
+  "duration_s": 56.933333,
+  "size_bytes": 28474352,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": "30/1",
+  "frames_decoded": 1708,
+  "stereo": true,
+  "audio_alignment": [
+    {
+      "start_s": 2.0,
+      "correlation": 0.999842,
+      "lag_ms": 0.0
+    },
+    {
+      "start_s": 23.0,
+      "correlation": 0.999743,
+      "lag_ms": 0.0
+    },
+    {
+      "start_s": 46.0,
+      "correlation": 0.999852,
+      "lag_ms": 0.0
+    }
+  ],
+  "nonblank_all_frames": true,
+  "minimum_frame_std": 27.058,
+  "checked_acts": [
+    {
+      "act": 0,
+      "pass": true,
+      "report_sha256": "997c6b88b1850b539e8049f5b0ae75db34640f30463273492acc68260505398e"
+    },
+    {
+      "act": 1,
+      "pass": true,
+      "report_sha256": "e78e577af78fca9684f08e05d5930f0209ae4890ea1b9103ad576127cb41fd48"
+    },
+    {
+      "act": 2,
+      "pass": true,
+      "report_sha256": "c0526a0445203b15d8bc28975d557776fba52b6524574ef9cdd49debb564cb88"
+    },
+    {
+      "act": 3,
+      "pass": true,
+      "report_sha256": "6221217e561de320a969bd2058755cf92cd7d1c93f10637a44f9365d338fcc3a"
+    },
+    {
+      "act": 4,
+      "pass": true,
+      "report_sha256": "c45f2a3d59129fc2cd0148f87f79deb07cf10cc54c36c554b5e26e3b7c0b5a83"
+    }
+  ],
+  "seek_determinism_samples": 28,
+  "editable_svg_files": 28,
+  "offline_player_pass": true,
+  "movie_sha256": "66c0e16ddbb0a277f345d8fc56df8961f94e6cc2d34a9b9a0b392f09b4cb2d26",
+  "runtime_version": "0.8.190"
+}

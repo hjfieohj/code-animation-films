@@ -1,0 +1,12 @@
+{
+  "duration": 215.416667,
+  "shots": 29,
+  "caption_cues": 101,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "audio_sample_rate": 48000,
+  "channels": 2,
+  "mix_correlation": 0.9997010952897792,
+  "full_decode": "pass"
+}

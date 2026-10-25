@@ -1,0 +1,143 @@
+{
+  "pass": true,
+  "slug": "clay-glow",
+  "seconds": 17.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "audio": false,
+  "bytes": 3379947,
+  "sha256": "2b27402aab8f9f60318f2da71795f8b7728bf720e7b5f7837f68325c30be6c40",
+  "seconds_spent": 101.2,
+  "check_scope": "Full-project static lint; startup runtime check at 0.25-0.75s; each visual sub-scene midpoint snapshot (or three continuous scene keyframes); complete encoded decode, duration/resolution/no-audio verification. Original project checks were completed during original delivery.",
+  "snapshot_times": [
+    2.89,
+    8.33,
+    13.770000000000001
+  ],
+  "check": {
+    "ok": true,
+    "strict": false,
+    "browserSkipped": false,
+    "lint": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "filesScanned": 1
+    },
+    "runtime": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 1,
+      "infoCount": 0,
+      "findings": [
+        {
+          "code": "console_warning",
+          "severity": "warning",
+          "message": "Scripts \"build/three.js\" and \"build/three.min.js\" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation",
+          "selector": "[data-composition-id]",
+          "dataAttributes": {
+            "data-hf-id": "hf-v9u6",
+            "data-composition-id": "main",
+            "data-width": "1920",
+            "data-height": "1080",
+            "data-duration": "17",
+            "data-start": "0"
+          },
+          "sourceFile": "index.html",
+          "bbox": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "time": 0,
+          "url": "",
+          "line": 0
+        }
+      ]
+    },
+    "layout": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "duration": 17,
+      "samples": [
+        0.6
+      ],
+      "transitionSamples": [],
+      "transitionSamplesDropped": 0,
+      "tolerance": 2,
+      "totalIssueCount": 0,
+      "truncated": false
+    },
+    "motion": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "samples": 0
+    },
+    "contrast": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "samples": [
+        0.6
+      ],
+      "checked": 0,
+      "passed": 0
+    },
+    "craft": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "step": 0,
+      "samples": 0
+    },
+    "hdr": {
+      "autoPromotion": null,
+      "inspection": "available"
+    },
+    "snapshots": {
+      "enabled": false,
+      "files": [],
+      "times": [],
+      "findingFiles": []
+    },
+    "scope": {
+      "range": [
+        0.25,
+        0.75
+      ],
+      "hiddenFindings": 0,
+      "notes": [
+        "Static lint and unscoped runtime failures remain project-wide.",
+        "Whole-timeline motion assertions, frozen-sweep detection and craft warnings are skipped for range checks."
+      ]
+    },
+    "saved": {
+      "id": "a38af0cf-cc47-4741-a8ad-dea65ec92fed",
+      "revision": "4d512aab-b80b-4813-8220-4469508532ac",
+      "report": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\clay-glow\\source\\.hyperframes\\artifacts\\checks\\a38af0cf-cc47-4741-a8ad-dea65ec92fed.json",
+      "attribution": "recorded-revision"
+    },
+    "_meta": {
+      "version": "0.8.199",
+      "latestVersion": "0.8.199",
+      "updateAvailable": false
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "11",
+  "speaker": "n",
+  "scene": "chapel",
+  "text": "神父为他们主持了秘密婚礼。他盼着这场相爱，能让两家人的刀剑停下来。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 6.936,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 5357080,
+      "text": "神父"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6367500,
+      "duration": 1530410,
+      "text": "为"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8152910,
+      "duration": 2168330,
+      "text": "他们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10449160,
+      "duration": 3060830,
+      "text": "主持"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13510000,
+      "duration": 2040830,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15806250,
+      "duration": 3443750,
+      "text": "秘密"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19377500,
+      "duration": 4209160,
+      "text": "婚礼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29464160,
+      "duration": 2295830,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31760000,
+      "duration": 2040830,
+      "text": "盼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33800830,
+      "duration": 1530410,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35586660,
+      "duration": 1147910,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36734580,
+      "duration": 1530410,
+      "text": "场"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38392910,
+      "duration": 3954160,
+      "text": "相爱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44005000,
+      "duration": 1402910,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45408330,
+      "duration": 1658330,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47321250,
+      "duration": 1913330,
+      "text": "两"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49234580,
+      "duration": 2806250,
+      "text": "家人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52040830,
+      "duration": 892910,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53061250,
+      "duration": 2040830,
+      "text": "刀"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55102080,
+      "duration": 2423330,
+      "text": "剑"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57780410,
+      "duration": 2423330,
+      "text": "停"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60204160,
+      "duration": 3443750,
+      "text": "下来"
+    }
+  ]
+}

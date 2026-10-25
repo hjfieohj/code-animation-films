@@ -1,0 +1,79 @@
+{
+  "id": "25",
+  "speaker": "j",
+  "scene": "juliet_crypt",
+  "text": "天快亮了。我们不是说好，要一起走吗？",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-7%",
+  "pitch": "-1Hz",
+  "name": "朱丽叶",
+  "duration": 4.68,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1037500,
+      "duration": 2688330,
+      "text": "天"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3725830,
+      "duration": 4972910,
+      "text": "快亮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8698750,
+      "duration": 2150410,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16801250,
+      "duration": 2822500,
+      "text": "我们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19757910,
+      "duration": 2553750,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22446250,
+      "duration": 2016250,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24462500,
+      "duration": 3494580,
+      "text": "好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30242080,
+      "duration": 1344160,
+      "text": "要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31720410,
+      "duration": 3629160,
+      "text": "一起"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35483750,
+      "duration": 2285000,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37768750,
+      "duration": 2822500,
+      "text": "吗"
+    }
+  ]
+}

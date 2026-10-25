@@ -1,0 +1,38 @@
+{
+  "duration": 28.5,
+  "fps": 30,
+  "acts": [
+    {
+      "id": "act0",
+      "start": 0,
+      "end": 4.62,
+      "title": "夜班邮局"
+    },
+    {
+      "id": "act1",
+      "start": 4.62,
+      "end": 7.96,
+      "title": "屋顶追逐"
+    },
+    {
+      "id": "act2",
+      "start": 7.96,
+      "end": 15.34,
+      "title": "纸船借风"
+    },
+    {
+      "id": "act3",
+      "start": 15.34,
+      "end": 22.12,
+      "title": "错过末班车"
+    },
+    {
+      "id": "act4",
+      "start": 22.12,
+      "end": 28.5,
+      "title": "把夜空拉开"
+    }
+  ],
+  "lyrics": [],
+  "caption_style": "vocal-aligned paper-word bounce, character hops, emotional emphasis, restrained audio reaction"
+}

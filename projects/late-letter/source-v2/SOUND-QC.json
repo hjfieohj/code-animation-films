@@ -1,0 +1,50 @@
+{
+  "duration": 215.392,
+  "sample_rate": 48000,
+  "channels": 2,
+  "frames": 10338816,
+  "dialogue": {
+    "peak": 0.47998,
+    "peak_dbfs": -6.38,
+    "rms_dbfs": -26.27,
+    "dc": -4.9e-06,
+    "clip_samples": 0
+  },
+  "music": {
+    "peak": 0.078308,
+    "peak_dbfs": -22.12,
+    "rms_dbfs": -43.46,
+    "dc": 7.9e-07,
+    "clip_samples": 0
+  },
+  "ambience": {
+    "peak": 0.029205,
+    "peak_dbfs": -30.69,
+    "rms_dbfs": -59.06,
+    "dc": 8.8e-07,
+    "clip_samples": 0
+  },
+  "mix": {
+    "peak": 0.489838,
+    "peak_dbfs": -6.2,
+    "rms_dbfs": -26.19,
+    "dc": -3.22e-06,
+    "clip_samples": 0,
+    "integrated_lufs": -21.4,
+    "loudness_range_lu": 11.4,
+    "true_peak_dbfs": -6.2
+  },
+  "speech_active_voice_to_bed_db": 23.3,
+  "sidechain": "actual voice RMS, 10 ms hop; 190 ms maximum hold + 80 ms Gaussian smoothing",
+  "carve": "1–4 kHz, up to 76% of this band during speech; overall music duck up to 9.37 dB",
+  "original_dialogue_sha256": "58884f457f88ac8f2addf2d3da68c15fb7f4222e3468f933d83cae4682dd0362",
+  "unchanged_protected_files": {
+    "assets/dialogue.wav": "58884f457f88ac8f2addf2d3da68c15fb7f4222e3468f933d83cae4682dd0362",
+    "TIMELINE.json": "9df24575d168414e7c05aa8f326f42681f4b55fb820c5dab380813f880927588",
+    "LIP-ENVELOPES.json": "96ba7a0265800e7acb4147688880ad5de40444482e824df1d803a66459c9942d",
+    "SCRIPT.json": "cffe2eb2807adbd15e67a8bd6a23e734b83bbe161bc76e8cad5688e660051a8f",
+    "中文字幕.srt": "3a878b7791172a89bb33327533d9d14eedab328d13c760465081f903eba73fc5"
+  },
+  "human_listening": "Not performed. Verified structurally and numerically; no claim of listening.",
+  "provenance": "Original deterministic synthesis; no source recording or existing melody sampled."
+}

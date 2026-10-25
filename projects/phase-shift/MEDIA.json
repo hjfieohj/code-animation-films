@@ -1,0 +1,11 @@
+{
+  "project": "phase-shift",
+  "archive": "https://github.com/hjfieohj/code-animation-films/releases/download/collection-2026-10-26/phase-shift--editable-project.zip",
+  "files": [
+    {
+      "path": "source/assets/score.wav",
+      "bytes": 5760078,
+      "sha256": "22df23c9e1ab873814a43236be2de247ecbed2d040eade3709b632a06354911b"
+    }
+  ]
+}

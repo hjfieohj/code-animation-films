@@ -1,0 +1,50 @@
+{
+  "pass": true,
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "768"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "1500"
+      }
+    ],
+    "format": {
+      "duration": "32.000000",
+      "size": "69040995"
+    }
+  },
+  "full_decode": "pass",
+  "black_intervals": [],
+  "audio_alignment": [
+    {
+      "seconds": 1,
+      "correlation": 0.9997954827945227,
+      "lag_ms": 0.0
+    },
+    {
+      "seconds": 13,
+      "correlation": 0.9999421075395881,
+      "lag_ms": 0.0
+    },
+    {
+      "seconds": 25,
+      "correlation": 0.9997269056645762,
+      "lag_ms": 0.0
+    }
+  ],
+  "expected_frames": 768,
+  "real_duration": 32.0,
+  "movie_sha256": "97935f61310b0ce6d010c63c8dd396f6728c006e6a1bef228a9fe0b2a4241762"
+}

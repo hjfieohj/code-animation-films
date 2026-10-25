@@ -1,0 +1,118 @@
+{
+  "pass": true,
+  "slug": "beyond-midnight",
+  "seconds": 17.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "audio": false,
+  "bytes": 68927140,
+  "sha256": "df52ebd2ae3add3eef7b94c405a4bee183c11cdb840f8c5decfdb92d548dddfb",
+  "seconds_spent": 174.1,
+  "check_scope": "Full-project static lint; startup runtime check at 0.25-0.75s; each visual sub-scene midpoint snapshot (or three continuous scene keyframes); complete encoded decode, duration/resolution/no-audio verification. Original project checks were completed during original delivery.",
+  "snapshot_times": [
+    2.89,
+    8.33,
+    13.770000000000001
+  ],
+  "check": {
+    "ok": true,
+    "strict": false,
+    "browserSkipped": false,
+    "lint": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "filesScanned": 1
+    },
+    "runtime": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": []
+    },
+    "layout": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "duration": 17,
+      "samples": [
+        0.6
+      ],
+      "transitionSamples": [],
+      "transitionSamplesDropped": 0,
+      "tolerance": 2,
+      "totalIssueCount": 0,
+      "truncated": false
+    },
+    "motion": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "samples": 0
+    },
+    "contrast": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": true,
+      "samples": [
+        0.6
+      ],
+      "checked": 1,
+      "passed": 1
+    },
+    "craft": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0,
+      "findings": [],
+      "enabled": false,
+      "step": 0,
+      "samples": 0
+    },
+    "hdr": {
+      "autoPromotion": null,
+      "inspection": "available"
+    },
+    "snapshots": {
+      "enabled": false,
+      "files": [],
+      "times": [],
+      "findingFiles": []
+    },
+    "scope": {
+      "range": [
+        0.25,
+        0.75
+      ],
+      "hiddenFindings": 0,
+      "notes": [
+        "Static lint and unscoped runtime failures remain project-wide.",
+        "Whole-timeline motion assertions, frozen-sweep detection and craft warnings are skipped for range checks."
+      ]
+    },
+    "saved": {
+      "id": "93f8066b-62f9-4016-a426-e3b03485dcc7",
+      "revision": "de847836-3226-4803-8c7f-2939bbb853fe",
+      "report": "C:/Users/YOUR_NAME\\Documents\\Codex\\2026-10-18\\new-chat\\work\\github-publication\\code-animation-films\\projects\\beyond-midnight\\source\\.hyperframes\\artifacts\\checks\\93f8066b-62f9-4016-a426-e3b03485dcc7.json",
+      "attribution": "recorded-revision"
+    },
+    "_meta": {
+      "version": "0.8.199",
+      "latestVersion": "0.8.199",
+      "updateAvailable": false
+    }
+  }
+}

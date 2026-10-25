@@ -1,0 +1,163 @@
+{
+  "id": "26",
+  "speaker": "n",
+  "scene": "embrace",
+  "text": "当朱丽叶终于醒来，身边的人却再也不会回答。她把额头靠在他胸前，最后一次，叫了他的名字。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 8.832,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 2806250,
+      "text": "当"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3943750,
+      "duration": 4081660,
+      "text": "朱丽叶"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8280410,
+      "duration": 2550830,
+      "text": "终于"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10959160,
+      "duration": 5102080,
+      "text": "醒来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18102080,
+      "duration": 3826660,
+      "text": "身边"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21928750,
+      "duration": 1020410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22949160,
+      "duration": 2295830,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25500000,
+      "duration": 1913330,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27540830,
+      "duration": 2168330,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29709160,
+      "duration": 892910,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30729580,
+      "duration": 2168330,
+      "text": "不会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33025410,
+      "duration": 4719580,
+      "text": "回答"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43495000,
+      "duration": 1785410,
+      "text": "她"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45280410,
+      "duration": 1530410,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46938750,
+      "duration": 4719580,
+      "text": "额头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51913330,
+      "duration": 2040830,
+      "text": "靠"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53954160,
+      "duration": 892910,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54974580,
+      "duration": 1275410,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56250000,
+      "duration": 5357080,
+      "text": "胸前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63010000,
+      "duration": 7908330,
+      "text": "最后一次"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72831660,
+      "duration": 2295830,
+      "text": "叫"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75127500,
+      "duration": 892910,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76147910,
+      "duration": 1402910,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77550830,
+      "duration": 1020410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78699160,
+      "duration": 3826660,
+      "text": "名字"
+    }
+  ]
+}

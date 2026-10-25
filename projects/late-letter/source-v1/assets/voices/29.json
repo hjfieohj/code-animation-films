@@ -1,0 +1,97 @@
+{
+  "id": "29",
+  "speaker": "n",
+  "scene": "empty",
+  "text": "维罗纳迎来了清晨。他们约定的明天，却永远留在了昨夜。",
+  "voice": "zh-CN-YunyangNeural",
+  "rate": "-2%",
+  "pitch": "-3Hz",
+  "name": "旁白",
+  "duration": 5.736,
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1010000,
+      "duration": 6122500,
+      "text": "维罗纳"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7387910,
+      "duration": 2805830,
+      "text": "迎来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10193750,
+      "duration": 892910,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11214160,
+      "duration": 5102080,
+      "text": "清晨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22191250,
+      "duration": 3188750,
+      "text": "他们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25507500,
+      "duration": 2806250,
+      "text": "约定"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28313750,
+      "duration": 765410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29206660,
+      "duration": 4847080,
+      "text": "明天"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35711660,
+      "duration": 2678750,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38517910,
+      "duration": 4719580,
+      "text": "永远"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43365000,
+      "duration": 1912910,
+      "text": "留"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45277910,
+      "duration": 1402910,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46681250,
+      "duration": 765410,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47574160,
+      "duration": 3826660,
+      "text": "昨夜"
+    }
+  ]
+}

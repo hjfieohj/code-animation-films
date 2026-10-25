@@ -1,0 +1,16 @@
+{
+  "project": "today-no-rush",
+  "archive": "https://github.com/hjfieohj/code-animation-films/releases/download/collection-2026-10-26/today-no-rush--editable-project.zip",
+  "files": [
+    {
+      "path": "source-v1/assets/song.wav",
+      "bytes": 8541194,
+      "sha256": "3a26d8566273eb37549193dd24c0750a915616e1f8264e6e73b8dd95e1500396"
+    },
+    {
+      "path": "source-v2/assets/song.wav",
+      "bytes": 8541194,
+      "sha256": "3a26d8566273eb37549193dd24c0750a915616e1f8264e6e73b8dd95e1500396"
+    }
+  ]
+}
