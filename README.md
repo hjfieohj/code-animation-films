@@ -1,6 +1,6 @@
 # 代码动画作品集 · Code Animation Films
 
-23 个视频项目，32 版原始交付记录，31 个可下载的视频公开版。包括 SVG 故事、音乐动画、纸艺、像素、黏土、HUD、Synthwave，以及 GPU 粒子与几何重组。每个项目都提供故事、制作方式、源码入口、版本和来源说明。
+23 个视频项目共有 32 条原始交付记录。由于《星星失物招领》的两版合并为一个公开视频，最终共有 31 个公开视频可供下载。包括 SVG 故事、音乐动画、纸艺、像素、黏土、HUD、Synthwave，以及 GPU 粒子与几何重组。每个项目都提供故事、制作方式、源码入口、版本和来源说明。
 
 用户构思、审美方向与多轮反馈，Codex 编写、调试和本地渲染。归档日期：2026-10-26。研习复现会明确标出上游作者，不作为原创展示。
 
@@ -45,6 +45,13 @@
 1. 在作品页下载 MP4；需要重新剪辑时下载「完整可编辑工程 ZIP」。
 2. 工程 ZIP 提供可分发的声音、字库和代码。`git clone` 默认只含代码、图形、字库与说明；声音大文件按需用 `python tools/restore_media.py phase-shift` 恢复，下载后逐文件校验 SHA-256。
 3. HyperFrames 项目安装已有免费 Node.js 22+、FFmpeg 和专用 Playwright `chrome-headless-shell` 后，在根目录执行 `python tools/render.py phase-shift`。设置 `HYPERFRAMES_BROWSER_PATH` 可指定自己已有的后台浏览器。脚本只渲染一个项目、一个 worker，先检查后导出。Anime.js 官方研习例见单独说明。
+
+   默认输出到仓库根目录下的 `local-renders/<项目目录名>.mp4`。多版本项目可用 `--version` 选择版本，用 `--output` 指定不同的文件名，避免覆盖。例如，单独保存《未发送》的前两版：
+
+   ```bash
+   python tools/render.py unsent --version 1 --output local-renders/unsent-v1.mp4
+   python tools/render.py unsent --version 2 --output local-renders/unsent-v2.mp4
+   ```
 
 ## 制作方法
 
